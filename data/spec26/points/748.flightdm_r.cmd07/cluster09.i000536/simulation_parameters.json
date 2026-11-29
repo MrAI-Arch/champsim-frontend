@@ -1,0 +1,7 @@
+{
+  "warmup_instructions": 100000000,
+  "simulation_instructions": 99900000,
+  "lookahead_instructions": 100000,
+  "simpoint_interval_instructions": 100000000,
+  "original_weight": 0.0728745
+}

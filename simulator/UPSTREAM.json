@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/ChampSim/ChampSim.git",
+  "branch": "master",
+  "commit": "5f0be14a12f81baec35583dd4721afa654e93981",
+  "checked_date": "2026-11-19",
+  "local_branch": "frontend/decoupled-jcache",
+  "predictor": "Current decoupled runner forces perfect conditional direction through trace lookahead in src/main.cc; gshare state remains for non-oracle model tests. Not CBP2025 TAGE-SC.",
+  "data_prefetchers": "L1I no; adapted Berti-style L1D and Bingo-style L2 modules; LLC no",
+  "prefetcher_sources": {
+    "repository": "https://github.com/Chen-Qixian/Berti-ChampSim-Prefetcher",
+    "commit": "008efb2c10363100a0eb6a1697cb0a8e7fd02a8e",
+    "license": "GPL-3.0-or-later for the artifact; this tree contains independent current-API adaptations",
+    "l1d": "berti_l1d: bounded local-delta page learner",
+    "l2": "bingo_l2: bounded spatial pattern learner"
+  },
+  "snapshot_repository": "https://github.com/MrAI-Arch/champsim-frontend"
+}

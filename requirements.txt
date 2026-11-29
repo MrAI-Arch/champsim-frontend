@@ -1,0 +1,2 @@
+# Optional plotting only; C++ replay and Slurm workers have no Python dependencies.
+matplotlib>=3.7,<3.10

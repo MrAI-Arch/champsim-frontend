@@ -1,0 +1,79 @@
+{
+  "scope": "Bounded real-trace connectivity validation only; not a full ROI experiment",
+  "point_id": "723.llvm_r.cmd01/cluster03.i000263",
+  "binary_sha256": "6d1b03af6fcefd6d0a28718a05de899a59172feeeebaff15dbfe328dbd83892d",
+  "results": [
+    {
+      "policy": "baseline",
+      "command": [
+        "/scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/bin/frontend_w16",
+        "--decoupled",
+        "--code-map",
+        "/scratch/ningzhiai/micro27_frontend/build/github_snapshot/results/github_validation/real_prefix/code.tsv",
+        "--no-repeat",
+        "--warmup-instructions",
+        "10000",
+        "--simulation-instructions",
+        "100000",
+        "--fetch-blocks",
+        "16",
+        "--json",
+        "/scratch/ningzhiai/micro27_frontend/build/github_snapshot/results/github_validation/real_prefix/baseline.json",
+        "/scratch/workloads/spec26/dataset_422/points/723.llvm_r.cmd01/cluster03.i000263/cluster03.i000263.champsimtrace.gz"
+      ],
+      "instructions": 100000,
+      "cycles": 111065,
+      "ipc": 0.9003736550668527,
+      "frontend_resyncs": 0
+    },
+    {
+      "policy": "jcache_top1",
+      "command": [
+        "/scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/bin/frontend_w16",
+        "--decoupled",
+        "--code-map",
+        "/scratch/ningzhiai/micro27_frontend/build/github_snapshot/results/github_validation/real_prefix/code.tsv",
+        "--no-repeat",
+        "--warmup-instructions",
+        "10000",
+        "--simulation-instructions",
+        "100000",
+        "--fetch-blocks",
+        "16",
+        "--json",
+        "/scratch/ningzhiai/micro27_frontend/build/github_snapshot/results/github_validation/real_prefix/jcache_top1.json",
+        "--jcache-unbounded",
+        "/scratch/workloads/spec26/dataset_422/points/723.llvm_r.cmd01/cluster03.i000263/cluster03.i000263.champsimtrace.gz"
+      ],
+      "instructions": 100000,
+      "cycles": 105992,
+      "ipc": 0.9434674315042645,
+      "frontend_resyncs": 0
+    },
+    {
+      "policy": "jcache_2path",
+      "command": [
+        "/scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/bin/frontend_w16",
+        "--decoupled",
+        "--code-map",
+        "/scratch/ningzhiai/micro27_frontend/build/github_snapshot/results/github_validation/real_prefix/code.tsv",
+        "--no-repeat",
+        "--warmup-instructions",
+        "10000",
+        "--simulation-instructions",
+        "100000",
+        "--fetch-blocks",
+        "16",
+        "--json",
+        "/scratch/ningzhiai/micro27_frontend/build/github_snapshot/results/github_validation/real_prefix/jcache_2path.json",
+        "--jcache-unbounded",
+        "--two-path",
+        "/scratch/workloads/spec26/dataset_422/points/723.llvm_r.cmd01/cluster03.i000263/cluster03.i000263.champsimtrace.gz"
+      ],
+      "instructions": 100000,
+      "cycles": 105276,
+      "ipc": 0.9498841141380752,
+      "frontend_resyncs": 0
+    }
+  ]
+}

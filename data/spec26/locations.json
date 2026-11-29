@@ -1,0 +1,27 @@
+{
+  "generated_utc": "2026-11-29T14:22:11.455287+00:00",
+  "dataset_root": "/scratch/workloads/spec26/dataset_422",
+  "spec_root": "/scratch/workloads/spec26/spec",
+  "dataset_spec_root": "/scratch/workloads/spec26/dataset_422/spec",
+  "manifest_sha256": "46f4fba4be730594e9250d508392f757a177e90130f18cc87d16f8cab91df190",
+  "points": 422,
+  "commands": 37,
+  "benchmarks": {
+    "709.cactus_r": 16,
+    "710.omnetpp_r": 72,
+    "714.cpython_r": 43,
+    "723.llvm_r": 22,
+    "727.cppcheck_r": 44,
+    "735.gem5_r": 43,
+    "748.flightdm_r": 109,
+    "753.ns3_r": 73
+  },
+  "total_bytes": {
+    "binary_trace": 414581489017,
+    "pt_trace": 320548950126,
+    "region_disassembly": 1683454812
+  },
+  "trace_hash_source": "Existing manifest validation receipts; bulk traces were not rehashed during export.",
+  "contents": "Paths, weights, original manifest, register maps, simulation parameters and original verification receipt.",
+  "external_contents": "Trace payloads, per-point disassembly, SPEC programs, source, input data, ELF images and bulk profiles remain at dataset_root."
+}

@@ -1,0 +1,3 @@
+[submodule "simulator/vcpkg"]
+	path = simulator/vcpkg
+	url = https://github.com/Microsoft/vcpkg.git

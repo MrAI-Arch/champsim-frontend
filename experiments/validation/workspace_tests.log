@@ -1,0 +1,52 @@
+mkdir -p build
+g++ -O2 -std=c++17 -Wall -Wextra -Wpedantic -o build/tc_offline tools/tc_offline.cpp
+mkdir -p build
+g++ -O2 -std=c++17 -Wall -Wextra -Wpedantic -o build/path_profile tools/path_profile.cpp
+OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tests -v
+test_bad_compressed_checksum_rejected (test_offline.OfflineTests) ... ok
+test_branch_classes_and_register_mapping (test_offline.OfflineTests) ... ok
+test_compressed_readers_and_literal_filenames (test_offline.OfflineTests) ... ok
+test_condition_is_stable_only_after_training (test_offline.OfflineTests) ... ok
+test_fetch_boundary_limits_baseline (test_offline.OfflineTests) ... ok
+test_fixed_length_taken_loop (test_offline.OfflineTests) ... ok
+test_invalid_counter_configuration_rejected (test_offline.OfflineTests) ... ok
+test_short_measurement_rejected (test_offline.OfflineTests) ... ok
+test_supplied_loop_matches_hand_calculation (test_offline.OfflineTests) ... ok
+test_truncated_record_rejected (test_offline.OfflineTests) ... ok
+test_warmup_and_measurement_are_exact (test_offline.OfflineTests) ... ok
+test_width_split_restarts_baseline_window (test_offline.OfflineTests) ... ok
+test_compressed_reader_and_truncated_record_failure (test_paths.PathProfileTests) ... ok
+test_exiting_direction_does_not_split_same_stored_instructions (test_paths.PathProfileTests) ... ok
+test_online_does_not_learn_from_its_current_window (test_paths.PathProfileTests) ... ok
+test_path_includes_terminal_indirect_but_does_not_cross_it (test_paths.PathProfileTests) ... ok
+test_second_path_covers_alternating_branch_and_stores_shared_prefix (test_paths.PathProfileTests) ... ok
+test_terminal_branch_direction_and_shared_prefix_do_not_duplicate_branch (test_paths.PathProfileTests) ... ok
+test_training_is_delayed_until_window_consumed (test_paths.PathProfileTests) ... ok
+test_two_conditionals_create_four_paths_not_two_directions (test_paths.PathProfileTests) ... ok
+test_warmup_may_end_inside_ordinary_fetch_block (test_paths.PathProfileTests) ... ok
+test_warmup_trains_and_measurement_count_is_exact (test_paths.PathProfileTests) ... ok
+test_path_coverage_weights_anchor_density (test_pipeline.PipelineTests) ... ok
+test_supply_uses_cycles_not_arithmetic_mean (test_pipeline.PipelineTests) ... ok
+test_top2_worker_and_summary_end_to_end (test_pipeline.PipelineTests) ... Starting bench.cmd00/r warmup 10 measurement 80
+Complete bench.cmd00/r elapsed=0.00s online coverage=1.000/1.000, prefix=4.875/4.875
+ok
+test_worker_completion_is_repeatable_and_detects_modified_input (test_pipeline.PipelineTests) ... Top-2 profiling complete 1/1; failed 0; unfinished 0
+/tmp/tmplky0yy1z/report.md
+Starting bench.cmd00/region00 warmup 7 measurement 80
+Complete bench.cmd00/region00 elapsed=0.01s supply=1.000/2.000/5.000
+Already complete: bench.cmd00/region00
+ok
+test_instruction_size_comes_from_bytes_and_preserves_pc (test_simulator_metadata.StaticMetadataTests) ... ok
+test_per_point_general_register_ids_do_not_change_reserved_branch_ids (test_simulator_metadata.StaticMetadataTests) ... ok
+test_static_branch_classes (test_simulator_metadata.StaticMetadataTests) ... ok
+test_bad_bbv_counter_rejected (test_spec26.Spec26Tests) ... ok
+test_cluster_excludes_tail_and_preserves_original_mass (test_spec26.Spec26Tests) ... ok
+test_private_inputs_never_write_to_template (test_spec26.Spec26Tests) ... ok
+test_specinvoke_parser_supports_stdin_and_unredirected_compiler (test_spec26.Spec26Tests) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.201s
+
+OK
+Complete 1/1; failed 0; unfinished 0
+/tmp/tmpnszc14yu/report.md

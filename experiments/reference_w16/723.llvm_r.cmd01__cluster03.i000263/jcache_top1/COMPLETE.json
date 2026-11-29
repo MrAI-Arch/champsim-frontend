@@ -1,0 +1,9 @@
+{
+  "point_id": "723.llvm_r.cmd01/cluster03.i000263",
+  "benchmark": "723.llvm_r",
+  "policy": "jcache_top1",
+  "result": "/scratch/ningzhiai/micro27_frontend/results/simulator/pure_frontend_upper_3_w16_v1/723.llvm_r.cmd01__cluster03.i000263/jcache_top1/RESULT.json",
+  "binary_sha256": "cf0818be31b1788debc7e9cba3f3192a577c9395b39e18b1bce30208adeb02fa",
+  "trace_sha256": "2f74b9c1f94846184ff3cbb4d1f7470865ac84036e987f365bd5fd3a88402474",
+  "finished_utc": "2026-11-21T14:39:47.884874+00:00"
+}

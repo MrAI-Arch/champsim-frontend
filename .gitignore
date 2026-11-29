@@ -1,0 +1,14 @@
+/build/
+/results/
+/.venv/
+**/__pycache__/
+*.pyc
+/tools/spec26_bbv/obj-intel64/
+/simulator/.cs*/
+/simulator/bin/
+/simulator/test/bin/
+/simulator/vcpkg_installed
+/simulator/_configuration.mk
+/simulator/absolute.options
+*.champsimtrace*
+*.pt.gz

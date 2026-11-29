@@ -1,0 +1,9 @@
+{
+  "points": 422,
+  "commands": 37,
+  "benchmarks": 8,
+  "static": 8,
+  "source_file_visits": 170129,
+  "dangling_source_links": [],
+  "verification": "Cohort and record/PC/reader/identity receipts checked; nonempty trace/disassembly, profile and static paths verified; existing trace hashes from prior full audit."
+}

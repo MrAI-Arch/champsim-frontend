@@ -1,0 +1,68 @@
+{
+  "created_utc": "2026-11-29T14:31:32.544177+00:00",
+  "status": "passed",
+  "commands": [
+    {
+      "command": "cd simulator && ./config.sh champsim_config.json && make -j2",
+      "status": "passed"
+    },
+    {
+      "command": "cd simulator && ./config.sh config/frontend/w16_pure_fe.json && make -j1",
+      "status": "passed"
+    },
+    {
+      "command": "make test",
+      "tests": 33,
+      "status": "passed"
+    },
+    {
+      "command": "make smoke",
+      "status": "passed"
+    },
+    {
+      "command": "cd simulator && make pytest",
+      "tests": 228,
+      "skipped": 1,
+      "status": "passed"
+    },
+    {
+      "command": "cd simulator && make -j2 test OBJ_ROOT=.cstest_snapshot DEP_ROOT=.cstest_snapshot CPPFLAGS=-I.csconfig TEST_CXXFLAGS=\"-g0 -O0\"",
+      "assertions": 11432,
+      "test_cases": 632,
+      "status": "passed"
+    },
+    {
+      "command": "python3 scripts/validate_simulator.py --binary simulator/bin/frontend_w16 --output results/github_validation/synthetic",
+      "synthetic_cases": 11,
+      "status": "passed"
+    },
+    {
+      "command": "python3 scripts/check_dataset.py",
+      "points": 422,
+      "bulk_trace_hashes_recomputed": false,
+      "status": "passed"
+    },
+    {
+      "command": "Bounded llvm cmd01 trace: 10K warmup + 100K ROI for baseline/top-1/top-2",
+      "policies": 3,
+      "status": "passed"
+    },
+    {
+      "command": "Mock Slurm submission checks --fetch-blocks 16 forwarding, 1-CPU arrays, no actual jobs submitted",
+      "status": "passed"
+    },
+    {
+      "command": "git submodule update --init --depth 1 simulator/vcpkg",
+      "pinned_commit": "6d7bf7ef2193e2d1c5798a5ff8811d533104c861",
+      "status": "passed"
+    }
+  ],
+  "compiler": "g++ (GCC) 11.5.0 20240719 (Red Hat 11.5.0-14)",
+  "python": "Python 3.9.25",
+  "dependency_validation": "Reused the original pinned vcpkg installation through an ignored local symlink; compiler rebuilt simulator and regression executables from the exported sources.",
+  "built_binary_sha256": {
+    "frontend_w16": "6d1b03af6fcefd6d0a28718a05de899a59172feeeebaff15dbfe328dbd83892d",
+    "frontend_w16_pure_fe": "f4428d632c92e4eedef1852d26e46faf81ae5111154cedeb150518a9e6142915"
+  },
+  "limitations": "Real trace validation is a short prefix, not a full ROI rerun. Existing nine full ROI receipts are retained separately. Existing compiler conversion/sign warnings are preserved."
+}

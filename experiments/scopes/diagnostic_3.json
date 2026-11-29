@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-11-21T09:24:32.198502+00:00",
+  "manifest": "/scratch/workloads/spec26/dataset_422/manifest.json",
+  "manifest_sha256": "46f4fba4be730594e9250d508392f757a177e90130f18cc87d16f8cab91df190",
+  "benchmarks": [
+    "727.cppcheck_r",
+    "723.llvm_r"
+  ],
+  "point_ids": [
+    "727.cppcheck_r.cmd02/cluster05.i004528",
+    "723.llvm_r.cmd00/cluster08.i005909",
+    "723.llvm_r.cmd01/cluster03.i000263"
+  ],
+  "point_count": 3,
+  "counts": {
+    "727.cppcheck_r": 1,
+    "723.llvm_r": 2
+  },
+  "scope_sha256": null,
+  "source_scope": "/scratch/ningzhiai/micro27_frontend/results/simulator/pure_frontend_upper_3_v3/scope.json",
+  "source_scope_sha256": "e074ad11ea42990d5c3213e8e6a4303e2bebdc6bc06d246059a6e1f92f7a2f8b",
+  "experiment": "pure_frontend_upper_fetch_blocks_16_v1",
+  "fetch_blocks": 16
+}

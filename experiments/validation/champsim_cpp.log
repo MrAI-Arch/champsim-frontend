@@ -1,0 +1,641 @@
+mkdir -p .cstest_snapshot/
+Building .cstest_snapshot/module_decl.inc with modules 
+Building .cstest_snapshot/legacy_bridge.h with modules 
+mkdir .cstest_snapshot/modules/
+mkdir .cstest_snapshot/test/
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/vmem.d -MT .cstest_snapshot/vmem.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/vmem.d src/vmem.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/tracereader.d -MT .cstest_snapshot/tracereader.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/tracereader.d src/tracereader.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/register_allocator.d -MT .cstest_snapshot/register_allocator.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/register_allocator.d src/register_allocator.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/ptw_builder.d -MT .cstest_snapshot/ptw_builder.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/ptw_builder.d src/ptw_builder.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/ptw.d -MT .cstest_snapshot/ptw.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/ptw.d src/ptw.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/plain_printer.d -MT .cstest_snapshot/plain_printer.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/plain_printer.d src/plain_printer.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/operable.d -MT .cstest_snapshot/operable.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/operable.d src/operable.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/ooo_cpu.d -MT .cstest_snapshot/ooo_cpu.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/ooo_cpu.d src/ooo_cpu.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/modules.d -MT .cstest_snapshot/modules.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/modules.d src/modules.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/8398b7f2cc14aeb1_main.d -MT .cstest_snapshot/8398b7f2cc14aeb1_main.o -I.csconfig -I.cstest_snapshot -DCHAMPSIM_BUILD=0x8398b7f2cc14aeb1 -MF .cstest_snapshot/8398b7f2cc14aeb1_main.d src/main.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/json_printer.d -MT .cstest_snapshot/json_printer.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/json_printer.d src/json_printer.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/generated_environment.d -MT .cstest_snapshot/generated_environment.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/generated_environment.d src/generated_environment.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/frontend.d -MT .cstest_snapshot/frontend.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/frontend.d src/frontend.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/extent.d -MT .cstest_snapshot/extent.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/extent.d src/extent.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/dram_stats.d -MT .cstest_snapshot/dram_stats.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/dram_stats.d src/dram_stats.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/dram_controller.d -MT .cstest_snapshot/dram_controller.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/dram_controller.d src/dram_controller.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/core_stats.d -MT .cstest_snapshot/core_stats.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/core_stats.d src/core_stats.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/chrono.d -MT .cstest_snapshot/chrono.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/chrono.d src/chrono.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/channel.d -MT .cstest_snapshot/channel.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/channel.d src/channel.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/champsim.d -MT .cstest_snapshot/champsim.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/champsim.d src/champsim.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/cache_stats.d -MT .cstest_snapshot/cache_stats.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/cache_stats.d src/cache_stats.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/cache.d -MT .cstest_snapshot/cache.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/cache.d src/cache.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/bandwidth.d -MT .cstest_snapshot/bandwidth.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/bandwidth.d src/bandwidth.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/address.d -MT .cstest_snapshot/address.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/address.d src/address.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/TEST_main.d -MT .cstest_snapshot/TEST_main.o -I.csconfig -I.cstest_snapshot -DCHAMPSIM_BUILD=0xTEST -MF .cstest_snapshot/TEST_main.d src/main.cc
+mkdir -p .cstest_snapshot/modules/replacement/srrip/
+mkdir -p .cstest_snapshot/modules/replacement/ship/
+mkdir -p .cstest_snapshot/modules/replacement/random/
+mkdir -p .cstest_snapshot/modules/replacement/lru/
+mkdir -p .cstest_snapshot/modules/replacement/drrip/
+mkdir -p .cstest_snapshot/modules/prefetcher/va_ampm_lite/
+mkdir -p .cstest_snapshot/modules/prefetcher/spp_dev/
+mkdir -p .cstest_snapshot/modules/prefetcher/no/
+mkdir -p .cstest_snapshot/modules/prefetcher/next_line/
+mkdir -p .cstest_snapshot/modules/prefetcher/ip_stride/
+mkdir -p .cstest_snapshot/modules/prefetcher/bingo_l2/
+mkdir -p .cstest_snapshot/modules/prefetcher/berti_l1d/
+mkdir -p .cstest_snapshot/modules/btb/basic_btb/
+mkdir -p .cstest_snapshot/modules/branch/perfect/
+mkdir -p .cstest_snapshot/modules/branch/perceptron/
+mkdir -p .cstest_snapshot/modules/branch/hashed_perceptron/
+mkdir -p .cstest_snapshot/modules/branch/gshare/
+mkdir -p .cstest_snapshot/modules/branch/bimodal/
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/instr.d -MT .cstest_snapshot/test/instr.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/instr.d test/cpp/src/instr.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/900-btb-bounds-check.d -MT .cstest_snapshot/test/900-btb-bounds-check.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/900-btb-bounds-check.d test/cpp/src/900-btb-bounds-check.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/803-vmem-offset.d -MT .cstest_snapshot/test/803-vmem-offset.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/803-vmem-offset.d test/cpp/src/803-vmem-offset.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/802-pte-page.d -MT .cstest_snapshot/test/802-pte-page.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/802-pte-page.d test/cpp/src/802-pte-page.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/801-vmem-duplicated.d -MT .cstest_snapshot/test/801-vmem-duplicated.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/801-vmem-duplicated.d test/cpp/src/801-vmem-duplicated.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/798-dram-plain-printer.d -MT .cstest_snapshot/test/798-dram-plain-printer.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/798-dram-plain-printer.d test/cpp/src/798-dram-plain-printer.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/751-channel-bit-select.d -MT .cstest_snapshot/test/751-channel-bit-select.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/751-channel-bit-select.d test/cpp/src/751-channel-bit-select.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/750-channel-dimensions.d -MT .cstest_snapshot/test/750-channel-dimensions.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/750-channel-dimensions.d test/cpp/src/750-channel-dimensions.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/702-dram-refresh.d -MT .cstest_snapshot/test/702-dram-refresh.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/702-dram-refresh.d test/cpp/src/702-dram-refresh.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/701-dram-scheduler.d -MT .cstest_snapshot/test/701-dram-scheduler.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/701-dram-scheduler.d test/cpp/src/701-dram-scheduler.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/700-dram-size.d -MT .cstest_snapshot/test/700-dram-size.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/700-dram-size.d test/cpp/src/700-dram-size.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/603-pte-page-correctness.d -MT .cstest_snapshot/test/603-pte-page-correctness.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/603-pte-page-correctness.d test/cpp/src/603-pte-page-correctness.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/602-walk-latency.d -MT .cstest_snapshot/test/602-walk-latency.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/602-walk-latency.d test/cpp/src/602-walk-latency.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/601-multiple-inflight-walks.d -MT .cstest_snapshot/test/601-multiple-inflight-walks.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/601-multiple-inflight-walks.d test/cpp/src/601-multiple-inflight-walks.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/600-ptw-path.d -MT .cstest_snapshot/test/600-ptw-path.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/600-ptw-path.d test/cpp/src/600-ptw-path.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/500-environment.d -MT .cstest_snapshot/test/500-environment.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/500-environment.d test/cpp/src/500-environment.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/498-cache-plain-printer.d -MT .cstest_snapshot/test/498-cache-plain-printer.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/498-cache-plain-printer.d test/cpp/src/498-cache-plain-printer.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/453-va-ampm-lite-behavior.d -MT .cstest_snapshot/test/453-va-ampm-lite-behavior.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/453-va-ampm-lite-behavior.d test/cpp/src/453-va-ampm-lite-behavior.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/452-ip-stride-behavior.d -MT .cstest_snapshot/test/452-ip-stride-behavior.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/452-ip-stride-behavior.d test/cpp/src/452-ip-stride-behavior.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/451-next-line-behavior.d -MT .cstest_snapshot/test/451-next-line-behavior.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/451-next-line-behavior.d test/cpp/src/451-next-line-behavior.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/445-ship-replacement.d -MT .cstest_snapshot/test/445-ship-replacement.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/445-ship-replacement.d test/cpp/src/445-ship-replacement.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/444-srrip-replacement.d -MT .cstest_snapshot/test/444-srrip-replacement.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/444-srrip-replacement.d test/cpp/src/444-srrip-replacement.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/443-replacement-interface-selection.d -MT .cstest_snapshot/test/443-replacement-interface-selection.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/443-replacement-interface-selection.d test/cpp/src/443-replacement-interface-selection.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/442-replacement-interface.d -MT .cstest_snapshot/test/442-replacement-interface.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/442-replacement-interface.d test/cpp/src/442-replacement-interface.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/441-replacement-bypass.d -MT .cstest_snapshot/test/441-replacement-bypass.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/441-replacement-bypass.d test/cpp/src/441-replacement-bypass.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/432-prefetch-metadata.d -MT .cstest_snapshot/test/432-prefetch-metadata.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/432-prefetch-metadata.d test/cpp/src/432-prefetch-metadata.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/431-merge-prefetch.d -MT .cstest_snapshot/test/431-merge-prefetch.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/431-merge-prefetch.d test/cpp/src/431-merge-prefetch.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/430-prefetcher-interface.d -MT .cstest_snapshot/test/430-prefetcher-interface.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/430-prefetcher-interface.d test/cpp/src/430-prefetcher-interface.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/426-internal-pq-size.d -MT .cstest_snapshot/test/426-internal-pq-size.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/426-internal-pq-size.d test/cpp/src/426-internal-pq-size.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/425-useless-prefetch.d -MT .cstest_snapshot/test/425-useless-prefetch.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/425-useless-prefetch.d test/cpp/src/425-useless-prefetch.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/424-duplicate-prefetch.d -MT .cstest_snapshot/test/424-duplicate-prefetch.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/424-duplicate-prefetch.d test/cpp/src/424-duplicate-prefetch.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/423-prefetcher-activate.d -MT .cstest_snapshot/test/423-prefetcher-activate.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/423-prefetcher-activate.d test/cpp/src/423-prefetcher-activate.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/422-prefetch-hit.d -MT .cstest_snapshot/test/422-prefetch-hit.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/422-prefetch-hit.d test/cpp/src/422-prefetch-hit.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/421-prefetch-fill-level.d -MT .cstest_snapshot/test/421-prefetch-fill-level.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/421-prefetch-fill-level.d test/cpp/src/421-prefetch-fill-level.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/420-issue-prefetch.d -MT .cstest_snapshot/test/420-issue-prefetch.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/420-issue-prefetch.d test/cpp/src/420-issue-prefetch.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/415-translation-collision.d -MT .cstest_snapshot/test/415-translation-collision.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/415-translation-collision.d test/cpp/src/415-translation-collision.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/414-tag-check-bound.d -MT .cstest_snapshot/test/414-tag-check-bound.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/414-tag-check-bound.d test/cpp/src/414-tag-check-bound.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/413-hit-under-miss.d -MT .cstest_snapshot/test/413-hit-under-miss.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/413-hit-under-miss.d test/cpp/src/413-hit-under-miss.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/412-queue-translation-miss.d -MT .cstest_snapshot/test/412-queue-translation-miss.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/412-queue-translation-miss.d test/cpp/src/412-queue-translation-miss.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/411-queue-translation-hit.d -MT .cstest_snapshot/test/411-queue-translation-hit.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/411-queue-translation-hit.d test/cpp/src/411-queue-translation-hit.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/408-set-independence.d -MT .cstest_snapshot/test/408-set-independence.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/408-set-independence.d test/cpp/src/408-set-independence.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/407-writeback-dirty.d -MT .cstest_snapshot/test/407-writeback-dirty.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/407-writeback-dirty.d test/cpp/src/407-writeback-dirty.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/406-mshr-merge.d -MT .cstest_snapshot/test/406-mshr-merge.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/406-mshr-merge.d test/cpp/src/406-mshr-merge.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/405-fill-eviction.d -MT .cstest_snapshot/test/405-fill-eviction.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/405-fill-eviction.d test/cpp/src/405-fill-eviction.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/404-fill-bandwidth.d -MT .cstest_snapshot/test/404-fill-bandwidth.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/404-fill-bandwidth.d test/cpp/src/404-fill-bandwidth.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/403-read-bandwidth.d -MT .cstest_snapshot/test/403-read-bandwidth.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/403-read-bandwidth.d test/cpp/src/403-read-bandwidth.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/402-miss-latency.d -MT .cstest_snapshot/test/402-miss-latency.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/402-miss-latency.d test/cpp/src/402-miss-latency.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/401-hit-latency.d -MT .cstest_snapshot/test/401-hit-latency.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/401-hit-latency.d test/cpp/src/401-hit-latency.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/400-cache-occupancy-size.d -MT .cstest_snapshot/test/400-cache-occupancy-size.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/400-cache-occupancy-size.d test/cpp/src/400-cache-occupancy-size.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/300-retire-from-rob.d -MT .cstest_snapshot/test/300-retire-from-rob.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/300-retire-from-rob.d test/cpp/src/300-retire-from-rob.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/250-load-scheduling.d -MT .cstest_snapshot/test/250-load-scheduling.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/250-load-scheduling.d test/cpp/src/250-load-scheduling.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/201-register-rename.d -MT .cstest_snapshot/test/201-register-rename.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/201-register-rename.d test/cpp/src/201-register-rename.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/200-rob-scheduling.d -MT .cstest_snapshot/test/200-rob-scheduling.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/200-rob-scheduling.d test/cpp/src/200-rob-scheduling.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/198-core-plain-printer.d -MT .cstest_snapshot/test/198-core-plain-printer.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/198-core-plain-printer.d test/cpp/src/198-core-plain-printer.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/180-decoupled-frontend.d -MT .cstest_snapshot/test/180-decoupled-frontend.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/180-decoupled-frontend.d test/cpp/src/180-decoupled-frontend.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/174-hashed-perceptron-ghist.d -MT .cstest_snapshot/test/174-hashed-perceptron-ghist.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/174-hashed-perceptron-ghist.d test/cpp/src/174-hashed-perceptron-ghist.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/171-bimodal-branch-predictor.d -MT .cstest_snapshot/test/171-bimodal-branch-predictor.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/171-bimodal-branch-predictor.d test/cpp/src/171-bimodal-branch-predictor.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/166-issue296-basic-btb-no-mispredict-on-not-taken.d -MT .cstest_snapshot/test/166-issue296-basic-btb-no-mispredict-on-not-taken.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/166-issue296-basic-btb-no-mispredict-on-not-taken.d test/cpp/src/166-issue296-basic-btb-no-mispredict-on-not-taken.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/165-basic-btb-no-evict-on-unknown-target.d -MT .cstest_snapshot/test/165-basic-btb-no-evict-on-unknown-target.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/165-basic-btb-no-evict-on-unknown-target.d test/cpp/src/165-basic-btb-no-evict-on-unknown-target.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/151-fetch-across-dib-hit.d -MT .cstest_snapshot/test/151-fetch-across-dib-hit.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/151-fetch-across-dib-hit.d test/cpp/src/151-fetch-across-dib-hit.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/150-fetch-bandwidth.d -MT .cstest_snapshot/test/150-fetch-bandwidth.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/150-fetch-bandwidth.d test/cpp/src/150-fetch-bandwidth.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/140-single-dib-lookup.d -MT .cstest_snapshot/test/140-single-dib-lookup.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/140-single-dib-lookup.d test/cpp/src/140-single-dib-lookup.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/121-dib-inorder.d -MT .cstest_snapshot/test/121-dib-inorder.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/121-dib-inorder.d test/cpp/src/121-dib-inorder.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/120-dib-bypass-decode.d -MT .cstest_snapshot/test/120-dib-bypass-decode.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/120-dib-bypass-decode.d test/cpp/src/120-dib-bypass-decode.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/100-core-latency.d -MT .cstest_snapshot/test/100-core-latency.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/100-core-latency.d test/cpp/src/100-core-latency.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/092-ptw-builder.d -MT .cstest_snapshot/test/092-ptw-builder.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/092-ptw-builder.d test/cpp/src/092-ptw-builder.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/091-cache-builder.d -MT .cstest_snapshot/test/091-cache-builder.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/091-cache-builder.d test/cpp/src/091-cache-builder.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/085-repeatable.d -MT .cstest_snapshot/test/085-repeatable.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/085-repeatable.d test/cpp/src/085-repeatable.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/084-tracereader-eof.d -MT .cstest_snapshot/test/084-tracereader-eof.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/084-tracereader-eof.d test/cpp/src/084-tracereader-eof.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/083-decompress-stream.d -MT .cstest_snapshot/test/083-decompress-stream.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/083-decompress-stream.d test/cpp/src/083-decompress-stream.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/082-branch-targets.d -MT .cstest_snapshot/test/082-branch-targets.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/082-branch-targets.d test/cpp/src/082-branch-targets.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/081-tracereader-instr-id.d -MT .cstest_snapshot/test/081-tracereader-instr-id.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/081-tracereader-instr-id.d test/cpp/src/081-tracereader-instr-id.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/080-tracereader.d -MT .cstest_snapshot/test/080-tracereader.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/080-tracereader.d test/cpp/src/080-tracereader.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/070-event-counter.d -MT .cstest_snapshot/test/070-event-counter.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/070-event-counter.d test/cpp/src/070-event-counter.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/048-stat-methods.d -MT .cstest_snapshot/test/048-stat-methods.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/048-stat-methods.d test/cpp/src/048-stat-methods.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/047-extent-set.d -MT .cstest_snapshot/test/047-extent-set.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/047-extent-set.d test/cpp/src/047-extent-set.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/046-is-specialization.d -MT .cstest_snapshot/test/046-is-specialization.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/046-is-specialization.d test/cpp/src/046-is-specialization.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/045-transform-while-n.d -MT .cstest_snapshot/test/045-transform-while-n.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/045-transform-while-n.d test/cpp/src/045-transform-while-n.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/044-extract.d -MT .cstest_snapshot/test/044-extract.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/044-extract.d test/cpp/src/044-extract.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/043-fwcounter.d -MT .cstest_snapshot/test/043-fwcounter.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/043-fwcounter.d test/cpp/src/043-fwcounter.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/042-get-span.d -MT .cstest_snapshot/test/042-get-span.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/042-get-span.d test/cpp/src/042-get-span.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/041-bitwise_ops.d -MT .cstest_snapshot/test/041-bitwise_ops.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/041-bitwise_ops.d test/cpp/src/041-bitwise_ops.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/040-lru-table.d -MT .cstest_snapshot/test/040-lru-table.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/040-lru-table.d test/cpp/src/040-lru-table.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/039-channel-members.d -MT .cstest_snapshot/test/039-channel-members.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/039-channel-members.d test/cpp/src/039-channel-members.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/038-channel-occupancy-size.d -MT .cstest_snapshot/test/038-channel-occupancy-size.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/038-channel-occupancy-size.d test/cpp/src/038-channel-occupancy-size.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/037-waitable.d -MT .cstest_snapshot/test/037-waitable.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/037-waitable.d test/cpp/src/037-waitable.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/036-bandwidth.d -MT .cstest_snapshot/test/036-bandwidth.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/036-bandwidth.d test/cpp/src/036-bandwidth.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/035-data-size.d -MT .cstest_snapshot/test/035-data-size.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/035-data-size.d test/cpp/src/035-data-size.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/034-extent.d -MT .cstest_snapshot/test/034-extent.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/034-extent.d test/cpp/src/034-extent.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/033-address-arithmetic.d -MT .cstest_snapshot/test/033-address-arithmetic.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/033-address-arithmetic.d test/cpp/src/033-address-arithmetic.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/032-address-slice-dynamic.d -MT .cstest_snapshot/test/032-address-slice-dynamic.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/032-address-slice-dynamic.d test/cpp/src/032-address-slice-dynamic.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/031-address-slice.d -MT .cstest_snapshot/test/031-address-slice.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/031-address-slice.d test/cpp/src/031-address-slice.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/030-address-ops.d -MT .cstest_snapshot/test/030-address-ops.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/030-address-ops.d test/cpp/src/030-address-ops.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/020-heartbeat-listener.d -MT .cstest_snapshot/test/020-heartbeat-listener.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/020-heartbeat-listener.d test/cpp/src/020-heartbeat-listener.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/001-operable.d -MT .cstest_snapshot/test/001-operable.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/001-operable.d test/cpp/src/001-operable.cc
+g++ @global.options @absolute.options -MM -MT .cstest_snapshot/test/TEST_000-test-main.d -MT .cstest_snapshot/test/TEST_000-test-main.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/test/TEST_000-test-main.d test/cpp/src/000-test-main.cc
+g++ @global.options @absolute.options @module.options -MM -MT .cstest_snapshot/modules/replacement/srrip/srrip.d -MT .cstest_snapshot/modules/replacement/srrip/srrip.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/modules/replacement/srrip/srrip.d replacement/srrip/srrip.cc
+g++ @global.options @absolute.options @module.options -MM -MT .cstest_snapshot/modules/replacement/ship/ship.d -MT .cstest_snapshot/modules/replacement/ship/ship.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/modules/replacement/ship/ship.d replacement/ship/ship.cc
+g++ @global.options @absolute.options @module.options -MM -MT .cstest_snapshot/modules/replacement/random/random.d -MT .cstest_snapshot/modules/replacement/random/random.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/modules/replacement/random/random.d replacement/random/random.cc
+g++ @global.options @absolute.options @module.options -MM -MT .cstest_snapshot/modules/replacement/lru/lru.d -MT .cstest_snapshot/modules/replacement/lru/lru.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/modules/replacement/lru/lru.d replacement/lru/lru.cc
+g++ @global.options @absolute.options @module.options -MM -MT .cstest_snapshot/modules/replacement/drrip/drrip.d -MT .cstest_snapshot/modules/replacement/drrip/drrip.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/modules/replacement/drrip/drrip.d replacement/drrip/drrip.cc
+g++ @global.options @absolute.options @module.options -MM -MT .cstest_snapshot/modules/prefetcher/va_ampm_lite/va_ampm_lite.d -MT .cstest_snapshot/modules/prefetcher/va_ampm_lite/va_ampm_lite.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/modules/prefetcher/va_ampm_lite/va_ampm_lite.d prefetcher/va_ampm_lite/va_ampm_lite.cc
+g++ @global.options @absolute.options @module.options -MM -MT .cstest_snapshot/modules/prefetcher/spp_dev/spp_dev.d -MT .cstest_snapshot/modules/prefetcher/spp_dev/spp_dev.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/modules/prefetcher/spp_dev/spp_dev.d prefetcher/spp_dev/spp_dev.cc
+g++ @global.options @absolute.options @module.options -MM -MT .cstest_snapshot/modules/prefetcher/no/no.d -MT .cstest_snapshot/modules/prefetcher/no/no.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/modules/prefetcher/no/no.d prefetcher/no/no.cc
+g++ @global.options @absolute.options @module.options -MM -MT .cstest_snapshot/modules/prefetcher/next_line/next_line.d -MT .cstest_snapshot/modules/prefetcher/next_line/next_line.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/modules/prefetcher/next_line/next_line.d prefetcher/next_line/next_line.cc
+g++ @global.options @absolute.options @module.options -MM -MT .cstest_snapshot/modules/prefetcher/ip_stride/ip_stride.d -MT .cstest_snapshot/modules/prefetcher/ip_stride/ip_stride.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/modules/prefetcher/ip_stride/ip_stride.d prefetcher/ip_stride/ip_stride.cc
+g++ @global.options @absolute.options @module.options -MM -MT .cstest_snapshot/modules/prefetcher/bingo_l2/bingo_l2.d -MT .cstest_snapshot/modules/prefetcher/bingo_l2/bingo_l2.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/modules/prefetcher/bingo_l2/bingo_l2.d prefetcher/bingo_l2/bingo_l2.cc
+g++ @global.options @absolute.options @module.options -MM -MT .cstest_snapshot/modules/prefetcher/berti_l1d/berti_l1d.d -MT .cstest_snapshot/modules/prefetcher/berti_l1d/berti_l1d.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/modules/prefetcher/berti_l1d/berti_l1d.d prefetcher/berti_l1d/berti_l1d.cc
+g++ @global.options @absolute.options @module.options -MM -MT .cstest_snapshot/modules/btb/basic_btb/return_stack.d -MT .cstest_snapshot/modules/btb/basic_btb/return_stack.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/modules/btb/basic_btb/return_stack.d btb/basic_btb/return_stack.cc
+g++ @global.options @absolute.options @module.options -MM -MT .cstest_snapshot/modules/btb/basic_btb/indirect_predictor.d -MT .cstest_snapshot/modules/btb/basic_btb/indirect_predictor.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/modules/btb/basic_btb/indirect_predictor.d btb/basic_btb/indirect_predictor.cc
+g++ @global.options @absolute.options @module.options -MM -MT .cstest_snapshot/modules/btb/basic_btb/direct_predictor.d -MT .cstest_snapshot/modules/btb/basic_btb/direct_predictor.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/modules/btb/basic_btb/direct_predictor.d btb/basic_btb/direct_predictor.cc
+g++ @global.options @absolute.options @module.options -MM -MT .cstest_snapshot/modules/btb/basic_btb/basic_btb.d -MT .cstest_snapshot/modules/btb/basic_btb/basic_btb.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/modules/btb/basic_btb/basic_btb.d btb/basic_btb/basic_btb.cc
+g++ @global.options @absolute.options @module.options -MM -MT .cstest_snapshot/modules/branch/perfect/perfect.d -MT .cstest_snapshot/modules/branch/perfect/perfect.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/modules/branch/perfect/perfect.d branch/perfect/perfect.cc
+g++ @global.options @absolute.options @module.options -MM -MT .cstest_snapshot/modules/branch/perceptron/perceptron.d -MT .cstest_snapshot/modules/branch/perceptron/perceptron.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/modules/branch/perceptron/perceptron.d branch/perceptron/perceptron.cc
+g++ @global.options @absolute.options @module.options -MM -MT .cstest_snapshot/modules/branch/hashed_perceptron/hashed_perceptron.d -MT .cstest_snapshot/modules/branch/hashed_perceptron/hashed_perceptron.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/modules/branch/hashed_perceptron/hashed_perceptron.d branch/hashed_perceptron/hashed_perceptron.cc
+g++ @global.options @absolute.options @module.options -MM -MT .cstest_snapshot/modules/branch/gshare/gshare.d -MT .cstest_snapshot/modules/branch/gshare/gshare.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/modules/branch/gshare/gshare.d branch/gshare/gshare.cc
+g++ @global.options @absolute.options @module.options -MM -MT .cstest_snapshot/modules/branch/bimodal/bimodal.d -MT .cstest_snapshot/modules/branch/bimodal/bimodal.o -I.csconfig -I.cstest_snapshot -MF .cstest_snapshot/modules/branch/bimodal/bimodal.d branch/bimodal/bimodal.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/address.o src/address.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/bandwidth.o src/bandwidth.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/cache.o src/cache.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/cache_stats.o src/cache_stats.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/champsim.o src/champsim.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/channel.o src/channel.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/chrono.o src/chrono.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/core_stats.o src/core_stats.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/dram_controller.o src/dram_controller.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/dram_stats.o src/dram_stats.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/extent.o src/extent.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/frontend.o src/frontend.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/generated_environment.o src/generated_environment.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/json_printer.o src/json_printer.cc
+src/json_printer.cc: In function ‘void to_json(nlohmann::json_abi_v3_12_0::json&, const stats_type&)’:
+src/json_printer.cc:44:106: warning: conversion from ‘long unsigned int’ to ‘double’ may change value [-Wconversion]
+   44 |       {"basic_block_avg_length", fe.basic_blocks ? static_cast<double>(fe.basic_block_instructions) / fe.basic_blocks : 0.0},
+      |                                                                                                       ~~~^~~~~~~~~~~~
+src/json_printer.cc:45:109: warning: conversion from ‘long unsigned int’ to ‘double’ may change value [-Wconversion]
+   45 |       {"avg_supplied_instructions_per_cycle", fe.cycles ? static_cast<double>(fe.fetched_instructions) / fe.cycles : 0.0},
+      |                                                                                                          ~~~^~~~~~
+src/json_printer.cc:46:114: warning: conversion from ‘long unsigned int’ to ‘double’ may change value [-Wconversion]
+   46 |       {"frontend_supplied_instructions_per_cycle", fe.cycles ? static_cast<double>(fe.fetched_instructions) / fe.cycles : 0.0},
+      |                                                                                                               ~~~^~~~~~
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -DCHAMPSIM_BUILD=0xTEST -g0 -O0 -c -o .cstest_snapshot/TEST_main.o src/main.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/modules.o src/modules.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/ooo_cpu.o src/ooo_cpu.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/operable.o src/operable.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/plain_printer.o src/plain_printer.cc
+src/ooo_cpu.cc: In member function ‘virtual long int O3_CPU::operate()’:
+src/ooo_cpu.cc:53:72: warning: conversion from ‘long long int’ to ‘double’ may change value [-Wconversion]
+   53 |       const double ipc = roi_cycles ? static_cast<double>(roi_instr) / roi_cycles : 0.0;
+      |                                                                        ^~~~~~~~~~
+src/ooo_cpu.cc: In member function ‘void O3_CPU::classify_cycle(long int, long int, long int, long int)’:
+src/ooo_cpu.cc:163:30: warning: comparison of integer expressions of different signedness: ‘std::__iterator_traits<__gnu_cxx::__normal_iterator<std::optional<LSQ_ENTRY>*, std::vector<std::optional<LSQ_ENTRY> > >, void>::difference_type’ {aka ‘long int’} and ‘std::size_t’ {aka ‘long unsigned int’} [-Wsign-compare]
+  162 |                         && ((std::count_if(std::begin(LQ), std::end(LQ), [](const auto& x) { return !x.has_value(); })
+      |                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  163 |                              < static_cast<std::size_t>(DISPATCH_BUFFER.front().source_memory.size()))
+      |                              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/ooo_cpu.cc: In member function ‘long int O3_CPU::dispatch_instruction()’:
+src/ooo_cpu.cc:902:14: warning: comparison of integer expressions of different signedness: ‘std::__iterator_traits<__gnu_cxx::__normal_iterator<std::optional<LSQ_ENTRY>*, std::vector<std::optional<LSQ_ENTRY> > >, void>::difference_type’ {aka ‘long int’} and ‘std::size_t’ {aka ‘long unsigned int’} [-Wsign-compare]
+  901 |     else if (std::count_if(std::begin(LQ), std::end(LQ), [](const auto& lq_entry) { return !lq_entry.has_value(); })
+      |              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  902 |              < static_cast<std::size_t>(head.source_memory.size()))
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/ptw.o src/ptw.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/ptw_builder.o src/ptw_builder.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/register_allocator.o src/register_allocator.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/tracereader.o src/tracereader.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/vmem.o src/vmem.cc
+In file included from src/tracereader.cc:22:
+/scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/inc/inf_stream.h: In member function ‘champsim::inf_istream<Tag, StreamType>::inf_streambuf<IStrm>::int_type champsim::inf_istream<Tag, StreamType>::inf_streambuf<IStrm>::underflow() [with IStrm = std::basic_ifstream<char>; Tag = champsim::decomp_tags::gzip_tag_t<>; StreamType = std::basic_ifstream<char>]’:
+/scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/inc/inf_stream.h:241:37: warning: ‘uns_out_buf’ may be used uninitialized [-Wmaybe-uninitialized]
+  241 |   strm->avail_out = uns_out_buf.size();
+      |                     ~~~~~~~~~~~~~~~~^~
+In file included from /usr/include/c++/11/tuple:39,
+                 from /usr/include/c++/11/bits/unique_ptr.h:37,
+                 from /usr/include/c++/11/memory:76,
+                 from /scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/inc/tracereader.h:22,
+                 from src/tracereader.cc:17:
+/usr/include/c++/11/array:176:7: note: by argument 1 of type ‘const std::array<unsigned char, 65536>*’ to ‘constexpr std::array<_Tp, _Nm>::size_type std::array<_Tp, _Nm>::size() const [with _Tp = unsigned char; long unsigned int _Nm = 65536]’ declared here
+  176 |       size() const noexcept { return _Nm; }
+      |       ^~~~
+In file included from src/tracereader.cc:22:
+/scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/inc/inf_stream.h:239:76: note: ‘uns_out_buf’ declared here
+  239 |   std::array<strm_out_buf_type, std::tuple_size<decltype(out_buf)>::value> uns_out_buf;
+      |                                                                            ^~~~~~~~~~~
+/scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/inc/inf_stream.h: In member function ‘champsim::inf_istream<Tag, StreamType>::inf_streambuf<IStrm>::int_type champsim::inf_istream<Tag, StreamType>::inf_streambuf<IStrm>::underflow() [with IStrm = std::basic_ifstream<char>; Tag = champsim::decomp_tags::lzma_tag_t<>; StreamType = std::basic_ifstream<char>]’:
+/scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/inc/inf_stream.h:241:37: warning: ‘uns_out_buf’ may be used uninitialized [-Wmaybe-uninitialized]
+  241 |   strm->avail_out = uns_out_buf.size();
+      |                     ~~~~~~~~~~~~~~~~^~
+In file included from /usr/include/c++/11/tuple:39,
+                 from /usr/include/c++/11/bits/unique_ptr.h:37,
+                 from /usr/include/c++/11/memory:76,
+                 from /scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/inc/tracereader.h:22,
+                 from src/tracereader.cc:17:
+/usr/include/c++/11/array:176:7: note: by argument 1 of type ‘const std::array<unsigned char, 65536>*’ to ‘constexpr std::array<_Tp, _Nm>::size_type std::array<_Tp, _Nm>::size() const [with _Tp = unsigned char; long unsigned int _Nm = 65536]’ declared here
+  176 |       size() const noexcept { return _Nm; }
+      |       ^~~~
+In file included from src/tracereader.cc:22:
+/scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/inc/inf_stream.h:239:76: note: ‘uns_out_buf’ declared here
+  239 |   std::array<strm_out_buf_type, std::tuple_size<decltype(out_buf)>::value> uns_out_buf;
+      |                                                                            ^~~~~~~~~~~
+/scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/inc/inf_stream.h: In member function ‘champsim::inf_istream<Tag, StreamType>::inf_streambuf<IStrm>::int_type champsim::inf_istream<Tag, StreamType>::inf_streambuf<IStrm>::underflow() [with IStrm = std::basic_ifstream<char>; Tag = champsim::decomp_tags::bzip2_tag_t; StreamType = std::basic_ifstream<char>]’:
+/scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/inc/inf_stream.h:241:37: warning: ‘uns_out_buf’ may be used uninitialized [-Wmaybe-uninitialized]
+  241 |   strm->avail_out = uns_out_buf.size();
+      |                     ~~~~~~~~~~~~~~~~^~
+In file included from /usr/include/c++/11/tuple:39,
+                 from /usr/include/c++/11/bits/unique_ptr.h:37,
+                 from /usr/include/c++/11/memory:76,
+                 from /scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/inc/tracereader.h:22,
+                 from src/tracereader.cc:17:
+/usr/include/c++/11/array:176:7: note: by argument 1 of type ‘const std::array<char, 65536>*’ to ‘constexpr std::array<_Tp, _Nm>::size_type std::array<_Tp, _Nm>::size() const [with _Tp = char; long unsigned int _Nm = 65536]’ declared here
+  176 |       size() const noexcept { return _Nm; }
+      |       ^~~~
+In file included from src/tracereader.cc:22:
+/scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/inc/inf_stream.h:239:76: note: ‘uns_out_buf’ declared here
+  239 |   std::array<strm_out_buf_type, std::tuple_size<decltype(out_buf)>::value> uns_out_buf;
+      |                                                                            ^~~~~~~~~~~
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/TEST_000-test-main.o test/cpp/src/000-test-main.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/001-operable.o test/cpp/src/001-operable.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/020-heartbeat-listener.o test/cpp/src/020-heartbeat-listener.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/030-address-ops.o test/cpp/src/030-address-ops.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/031-address-slice.o test/cpp/src/031-address-slice.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/032-address-slice-dynamic.o test/cpp/src/032-address-slice-dynamic.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/033-address-arithmetic.o test/cpp/src/033-address-arithmetic.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/034-extent.o test/cpp/src/034-extent.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/035-data-size.o test/cpp/src/035-data-size.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/036-bandwidth.o test/cpp/src/036-bandwidth.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/037-waitable.o test/cpp/src/037-waitable.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/038-channel-occupancy-size.o test/cpp/src/038-channel-occupancy-size.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/039-channel-members.o test/cpp/src/039-channel-members.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/040-lru-table.o test/cpp/src/040-lru-table.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/041-bitwise_ops.o test/cpp/src/041-bitwise_ops.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/042-get-span.o test/cpp/src/042-get-span.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/043-fwcounter.o test/cpp/src/043-fwcounter.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/044-extract.o test/cpp/src/044-extract.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/045-transform-while-n.o test/cpp/src/045-transform-while-n.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/046-is-specialization.o test/cpp/src/046-is-specialization.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/047-extent-set.o test/cpp/src/047-extent-set.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/048-stat-methods.o test/cpp/src/048-stat-methods.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/070-event-counter.o test/cpp/src/070-event-counter.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/080-tracereader.o test/cpp/src/080-tracereader.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/081-tracereader-instr-id.o test/cpp/src/081-tracereader-instr-id.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/082-branch-targets.o test/cpp/src/082-branch-targets.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/083-decompress-stream.o test/cpp/src/083-decompress-stream.cc
+In file included from test/cpp/src/083-decompress-stream.cc:3:
+/scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/inc/inf_stream.h: In member function ‘champsim::inf_istream<Tag, StreamType>::inf_streambuf<IStrm>::int_type champsim::inf_istream<Tag, StreamType>::inf_streambuf<IStrm>::underflow() [with IStrm = std::__cxx11::basic_istringstream<char>; Tag = champsim::decomp_tags::gzip_tag_t<>; StreamType = std::__cxx11::basic_istringstream<char>]’:
+/scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/inc/inf_stream.h:241:37: warning: ‘uns_out_buf’ may be used uninitialized [-Wmaybe-uninitialized]
+  241 |   strm->avail_out = uns_out_buf.size();
+      |                     ~~~~~~~~~~~~~~~~^~
+In file included from /usr/include/c++/11/tuple:39,
+                 from /usr/include/c++/11/functional:54,
+                 from /usr/include/c++/11/pstl/glue_algorithm_defs.h:13,
+                 from /usr/include/c++/11/algorithm:74,
+                 from /scratch/ningzhiai/micro27_frontend/simulator/vcpkg_installed/x64-linux/include/catch2/benchmark/detail/catch_estimate_clock.hpp:20,
+                 from /scratch/ningzhiai/micro27_frontend/simulator/vcpkg_installed/x64-linux/include/catch2/benchmark/catch_benchmark.hpp:26,
+                 from /scratch/ningzhiai/micro27_frontend/simulator/vcpkg_installed/x64-linux/include/catch2/benchmark/catch_benchmark_all.hpp:24,
+                 from /scratch/ningzhiai/micro27_frontend/simulator/vcpkg_installed/x64-linux/include/catch2/catch_all.hpp:25,
+                 from /scratch/ningzhiai/micro27_frontend/simulator/vcpkg_installed/x64-linux/include/catch.hpp:1,
+                 from test/cpp/src/083-decompress-stream.cc:1:
+/usr/include/c++/11/array:176:7: note: by argument 1 of type ‘const std::array<unsigned char, 65536>*’ to ‘constexpr std::array<_Tp, _Nm>::size_type std::array<_Tp, _Nm>::size() const [with _Tp = unsigned char; long unsigned int _Nm = 65536]’ declared here
+  176 |       size() const noexcept { return _Nm; }
+      |       ^~~~
+In file included from test/cpp/src/083-decompress-stream.cc:3:
+/scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/inc/inf_stream.h:239:76: note: ‘uns_out_buf’ declared here
+  239 |   std::array<strm_out_buf_type, std::tuple_size<decltype(out_buf)>::value> uns_out_buf;
+      |                                                                            ^~~~~~~~~~~
+/scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/inc/inf_stream.h: In member function ‘champsim::inf_istream<Tag, StreamType>::inf_streambuf<IStrm>::int_type champsim::inf_istream<Tag, StreamType>::inf_streambuf<IStrm>::underflow() [with IStrm = std::__cxx11::basic_istringstream<char>; Tag = champsim::decomp_tags::lzma_tag_t<>; StreamType = std::__cxx11::basic_istringstream<char>]’:
+/scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/inc/inf_stream.h:241:37: warning: ‘uns_out_buf’ may be used uninitialized [-Wmaybe-uninitialized]
+  241 |   strm->avail_out = uns_out_buf.size();
+      |                     ~~~~~~~~~~~~~~~~^~
+In file included from /usr/include/c++/11/tuple:39,
+                 from /usr/include/c++/11/functional:54,
+                 from /usr/include/c++/11/pstl/glue_algorithm_defs.h:13,
+                 from /usr/include/c++/11/algorithm:74,
+                 from /scratch/ningzhiai/micro27_frontend/simulator/vcpkg_installed/x64-linux/include/catch2/benchmark/detail/catch_estimate_clock.hpp:20,
+                 from /scratch/ningzhiai/micro27_frontend/simulator/vcpkg_installed/x64-linux/include/catch2/benchmark/catch_benchmark.hpp:26,
+                 from /scratch/ningzhiai/micro27_frontend/simulator/vcpkg_installed/x64-linux/include/catch2/benchmark/catch_benchmark_all.hpp:24,
+                 from /scratch/ningzhiai/micro27_frontend/simulator/vcpkg_installed/x64-linux/include/catch2/catch_all.hpp:25,
+                 from /scratch/ningzhiai/micro27_frontend/simulator/vcpkg_installed/x64-linux/include/catch.hpp:1,
+                 from test/cpp/src/083-decompress-stream.cc:1:
+/usr/include/c++/11/array:176:7: note: by argument 1 of type ‘const std::array<unsigned char, 65536>*’ to ‘constexpr std::array<_Tp, _Nm>::size_type std::array<_Tp, _Nm>::size() const [with _Tp = unsigned char; long unsigned int _Nm = 65536]’ declared here
+  176 |       size() const noexcept { return _Nm; }
+      |       ^~~~
+In file included from test/cpp/src/083-decompress-stream.cc:3:
+/scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/inc/inf_stream.h:239:76: note: ‘uns_out_buf’ declared here
+  239 |   std::array<strm_out_buf_type, std::tuple_size<decltype(out_buf)>::value> uns_out_buf;
+      |                                                                            ^~~~~~~~~~~
+/scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/inc/inf_stream.h: In member function ‘champsim::inf_istream<Tag, StreamType>::inf_streambuf<IStrm>::int_type champsim::inf_istream<Tag, StreamType>::inf_streambuf<IStrm>::underflow() [with IStrm = std::__cxx11::basic_istringstream<char>; Tag = champsim::decomp_tags::bzip2_tag_t; StreamType = std::__cxx11::basic_istringstream<char>]’:
+/scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/inc/inf_stream.h:241:37: warning: ‘uns_out_buf’ may be used uninitialized [-Wmaybe-uninitialized]
+  241 |   strm->avail_out = uns_out_buf.size();
+      |                     ~~~~~~~~~~~~~~~~^~
+In file included from /usr/include/c++/11/tuple:39,
+                 from /usr/include/c++/11/functional:54,
+                 from /usr/include/c++/11/pstl/glue_algorithm_defs.h:13,
+                 from /usr/include/c++/11/algorithm:74,
+                 from /scratch/ningzhiai/micro27_frontend/simulator/vcpkg_installed/x64-linux/include/catch2/benchmark/detail/catch_estimate_clock.hpp:20,
+                 from /scratch/ningzhiai/micro27_frontend/simulator/vcpkg_installed/x64-linux/include/catch2/benchmark/catch_benchmark.hpp:26,
+                 from /scratch/ningzhiai/micro27_frontend/simulator/vcpkg_installed/x64-linux/include/catch2/benchmark/catch_benchmark_all.hpp:24,
+                 from /scratch/ningzhiai/micro27_frontend/simulator/vcpkg_installed/x64-linux/include/catch2/catch_all.hpp:25,
+                 from /scratch/ningzhiai/micro27_frontend/simulator/vcpkg_installed/x64-linux/include/catch.hpp:1,
+                 from test/cpp/src/083-decompress-stream.cc:1:
+/usr/include/c++/11/array:176:7: note: by argument 1 of type ‘const std::array<char, 65536>*’ to ‘constexpr std::array<_Tp, _Nm>::size_type std::array<_Tp, _Nm>::size() const [with _Tp = char; long unsigned int _Nm = 65536]’ declared here
+  176 |       size() const noexcept { return _Nm; }
+      |       ^~~~
+In file included from test/cpp/src/083-decompress-stream.cc:3:
+/scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/inc/inf_stream.h:239:76: note: ‘uns_out_buf’ declared here
+  239 |   std::array<strm_out_buf_type, std::tuple_size<decltype(out_buf)>::value> uns_out_buf;
+      |                                                                            ^~~~~~~~~~~
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/084-tracereader-eof.o test/cpp/src/084-tracereader-eof.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/085-repeatable.o test/cpp/src/085-repeatable.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/091-cache-builder.o test/cpp/src/091-cache-builder.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/092-ptw-builder.o test/cpp/src/092-ptw-builder.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/100-core-latency.o test/cpp/src/100-core-latency.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/120-dib-bypass-decode.o test/cpp/src/120-dib-bypass-decode.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/121-dib-inorder.o test/cpp/src/121-dib-inorder.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/140-single-dib-lookup.o test/cpp/src/140-single-dib-lookup.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/150-fetch-bandwidth.o test/cpp/src/150-fetch-bandwidth.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/151-fetch-across-dib-hit.o test/cpp/src/151-fetch-across-dib-hit.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/165-basic-btb-no-evict-on-unknown-target.o test/cpp/src/165-basic-btb-no-evict-on-unknown-target.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/166-issue296-basic-btb-no-mispredict-on-not-taken.o test/cpp/src/166-issue296-basic-btb-no-mispredict-on-not-taken.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/171-bimodal-branch-predictor.o test/cpp/src/171-bimodal-branch-predictor.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/174-hashed-perceptron-ghist.o test/cpp/src/174-hashed-perceptron-ghist.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/180-decoupled-frontend.o test/cpp/src/180-decoupled-frontend.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/198-core-plain-printer.o test/cpp/src/198-core-plain-printer.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/200-rob-scheduling.o test/cpp/src/200-rob-scheduling.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/201-register-rename.o test/cpp/src/201-register-rename.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/250-load-scheduling.o test/cpp/src/250-load-scheduling.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/300-retire-from-rob.o test/cpp/src/300-retire-from-rob.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/400-cache-occupancy-size.o test/cpp/src/400-cache-occupancy-size.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/401-hit-latency.o test/cpp/src/401-hit-latency.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/402-miss-latency.o test/cpp/src/402-miss-latency.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/403-read-bandwidth.o test/cpp/src/403-read-bandwidth.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/404-fill-bandwidth.o test/cpp/src/404-fill-bandwidth.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/405-fill-eviction.o test/cpp/src/405-fill-eviction.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/406-mshr-merge.o test/cpp/src/406-mshr-merge.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/407-writeback-dirty.o test/cpp/src/407-writeback-dirty.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/408-set-independence.o test/cpp/src/408-set-independence.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/411-queue-translation-hit.o test/cpp/src/411-queue-translation-hit.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/412-queue-translation-miss.o test/cpp/src/412-queue-translation-miss.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/413-hit-under-miss.o test/cpp/src/413-hit-under-miss.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/414-tag-check-bound.o test/cpp/src/414-tag-check-bound.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/415-translation-collision.o test/cpp/src/415-translation-collision.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/420-issue-prefetch.o test/cpp/src/420-issue-prefetch.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/421-prefetch-fill-level.o test/cpp/src/421-prefetch-fill-level.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/422-prefetch-hit.o test/cpp/src/422-prefetch-hit.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/423-prefetcher-activate.o test/cpp/src/423-prefetcher-activate.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/424-duplicate-prefetch.o test/cpp/src/424-duplicate-prefetch.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/425-useless-prefetch.o test/cpp/src/425-useless-prefetch.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/426-internal-pq-size.o test/cpp/src/426-internal-pq-size.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/430-prefetcher-interface.o test/cpp/src/430-prefetcher-interface.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/431-merge-prefetch.o test/cpp/src/431-merge-prefetch.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/432-prefetch-metadata.o test/cpp/src/432-prefetch-metadata.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/441-replacement-bypass.o test/cpp/src/441-replacement-bypass.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/442-replacement-interface.o test/cpp/src/442-replacement-interface.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/443-replacement-interface-selection.o test/cpp/src/443-replacement-interface-selection.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/444-srrip-replacement.o test/cpp/src/444-srrip-replacement.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/445-ship-replacement.o test/cpp/src/445-ship-replacement.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/451-next-line-behavior.o test/cpp/src/451-next-line-behavior.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/452-ip-stride-behavior.o test/cpp/src/452-ip-stride-behavior.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/453-va-ampm-lite-behavior.o test/cpp/src/453-va-ampm-lite-behavior.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/498-cache-plain-printer.o test/cpp/src/498-cache-plain-printer.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/500-environment.o test/cpp/src/500-environment.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/600-ptw-path.o test/cpp/src/600-ptw-path.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/601-multiple-inflight-walks.o test/cpp/src/601-multiple-inflight-walks.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/602-walk-latency.o test/cpp/src/602-walk-latency.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/603-pte-page-correctness.o test/cpp/src/603-pte-page-correctness.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/700-dram-size.o test/cpp/src/700-dram-size.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/701-dram-scheduler.o test/cpp/src/701-dram-scheduler.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/702-dram-refresh.o test/cpp/src/702-dram-refresh.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/750-channel-dimensions.o test/cpp/src/750-channel-dimensions.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/751-channel-bit-select.o test/cpp/src/751-channel-bit-select.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/798-dram-plain-printer.o test/cpp/src/798-dram-plain-printer.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/801-vmem-duplicated.o test/cpp/src/801-vmem-duplicated.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/802-pte-page.o test/cpp/src/802-pte-page.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/803-vmem-offset.o test/cpp/src/803-vmem-offset.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/900-btb-bounds-check.o test/cpp/src/900-btb-bounds-check.cc
+g++ @global.options @absolute.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/test/instr.o test/cpp/src/instr.cc
+g++ @global.options @absolute.options @module.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/modules/branch/bimodal/bimodal.o branch/bimodal/bimodal.cc
+g++ @global.options @absolute.options @module.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/modules/branch/gshare/gshare.o branch/gshare/gshare.cc
+g++ @global.options @absolute.options @module.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/modules/branch/hashed_perceptron/hashed_perceptron.o branch/hashed_perceptron/hashed_perceptron.cc
+g++ @global.options @absolute.options @module.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/modules/branch/perceptron/perceptron.o branch/perceptron/perceptron.cc
+g++ @global.options @absolute.options @module.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/modules/branch/perfect/perfect.o branch/perfect/perfect.cc
+g++ @global.options @absolute.options @module.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/modules/btb/basic_btb/basic_btb.o btb/basic_btb/basic_btb.cc
+g++ @global.options @absolute.options @module.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/modules/btb/basic_btb/direct_predictor.o btb/basic_btb/direct_predictor.cc
+g++ @global.options @absolute.options @module.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/modules/btb/basic_btb/indirect_predictor.o btb/basic_btb/indirect_predictor.cc
+g++ @global.options @absolute.options @module.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/modules/btb/basic_btb/return_stack.o btb/basic_btb/return_stack.cc
+g++ @global.options @absolute.options @module.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/modules/prefetcher/berti_l1d/berti_l1d.o prefetcher/berti_l1d/berti_l1d.cc
+g++ @global.options @absolute.options @module.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/modules/prefetcher/bingo_l2/bingo_l2.o prefetcher/bingo_l2/bingo_l2.cc
+g++ @global.options @absolute.options @module.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/modules/prefetcher/ip_stride/ip_stride.o prefetcher/ip_stride/ip_stride.cc
+g++ @global.options @absolute.options @module.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/modules/prefetcher/next_line/next_line.o prefetcher/next_line/next_line.cc
+g++ @global.options @absolute.options @module.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/modules/prefetcher/no/no.o prefetcher/no/no.cc
+g++ @global.options @absolute.options @module.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/modules/prefetcher/spp_dev/spp_dev.o prefetcher/spp_dev/spp_dev.cc
+g++ @global.options @absolute.options @module.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/modules/prefetcher/va_ampm_lite/va_ampm_lite.o prefetcher/va_ampm_lite/va_ampm_lite.cc
+g++ @global.options @absolute.options @module.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/modules/replacement/drrip/drrip.o replacement/drrip/drrip.cc
+g++ @global.options @absolute.options @module.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/modules/replacement/lru/lru.o replacement/lru/lru.cc
+g++ @global.options @absolute.options @module.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/modules/replacement/random/random.o replacement/random/random.cc
+g++ @global.options @absolute.options @module.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/modules/replacement/ship/ship.o replacement/ship/ship.cc
+g++ @global.options @absolute.options @module.options -I.csconfig -I.cstest_snapshot -DCHAMPSIM_TEST_BUILD -g0 -O0 -c -o .cstest_snapshot/modules/replacement/srrip/srrip.o replacement/srrip/srrip.cc
+mkdir -p test/bin/
+g++ -L/scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/vcpkg_installed/x64-linux/lib -L/scratch/ningzhiai/micro27_frontend/build/github_snapshot/simulator/vcpkg_installed/x64-linux/lib/manual-link -o test/bin/000-test-main .cstest_snapshot/address.o .cstest_snapshot/bandwidth.o .cstest_snapshot/cache.o .cstest_snapshot/cache_stats.o .cstest_snapshot/champsim.o .cstest_snapshot/channel.o .cstest_snapshot/chrono.o .cstest_snapshot/core_stats.o .cstest_snapshot/dram_controller.o .cstest_snapshot/dram_stats.o .cstest_snapshot/extent.o .cstest_snapshot/frontend.o .cstest_snapshot/generated_environment.o .cstest_snapshot/json_printer.o .cstest_snapshot/TEST_main.o .cstest_snapshot/modules.o .cstest_snapshot/ooo_cpu.o .cstest_snapshot/operable.o .cstest_snapshot/plain_printer.o .cstest_snapshot/ptw.o .cstest_snapshot/ptw_builder.o .cstest_snapshot/register_allocator.o .cstest_snapshot/tracereader.o .cstest_snapshot/vmem.o .cstest_snapshot/test/TEST_000-test-main.o .cstest_snapshot/test/001-operable.o .cstest_snapshot/test/020-heartbeat-listener.o .cstest_snapshot/test/030-address-ops.o .cstest_snapshot/test/031-address-slice.o .cstest_snapshot/test/032-address-slice-dynamic.o .cstest_snapshot/test/033-address-arithmetic.o .cstest_snapshot/test/034-extent.o .cstest_snapshot/test/035-data-size.o .cstest_snapshot/test/036-bandwidth.o .cstest_snapshot/test/037-waitable.o .cstest_snapshot/test/038-channel-occupancy-size.o .cstest_snapshot/test/039-channel-members.o .cstest_snapshot/test/040-lru-table.o .cstest_snapshot/test/041-bitwise_ops.o .cstest_snapshot/test/042-get-span.o .cstest_snapshot/test/043-fwcounter.o .cstest_snapshot/test/044-extract.o .cstest_snapshot/test/045-transform-while-n.o .cstest_snapshot/test/046-is-specialization.o .cstest_snapshot/test/047-extent-set.o .cstest_snapshot/test/048-stat-methods.o .cstest_snapshot/test/070-event-counter.o .cstest_snapshot/test/080-tracereader.o .cstest_snapshot/test/081-tracereader-instr-id.o .cstest_snapshot/test/082-branch-targets.o .cstest_snapshot/test/083-decompress-stream.o .cstest_snapshot/test/084-tracereader-eof.o .cstest_snapshot/test/085-repeatable.o .cstest_snapshot/test/091-cache-builder.o .cstest_snapshot/test/092-ptw-builder.o .cstest_snapshot/test/100-core-latency.o .cstest_snapshot/test/120-dib-bypass-decode.o .cstest_snapshot/test/121-dib-inorder.o .cstest_snapshot/test/140-single-dib-lookup.o .cstest_snapshot/test/150-fetch-bandwidth.o .cstest_snapshot/test/151-fetch-across-dib-hit.o .cstest_snapshot/test/165-basic-btb-no-evict-on-unknown-target.o .cstest_snapshot/test/166-issue296-basic-btb-no-mispredict-on-not-taken.o .cstest_snapshot/test/171-bimodal-branch-predictor.o .cstest_snapshot/test/174-hashed-perceptron-ghist.o .cstest_snapshot/test/180-decoupled-frontend.o .cstest_snapshot/test/198-core-plain-printer.o .cstest_snapshot/test/200-rob-scheduling.o .cstest_snapshot/test/201-register-rename.o .cstest_snapshot/test/250-load-scheduling.o .cstest_snapshot/test/300-retire-from-rob.o .cstest_snapshot/test/400-cache-occupancy-size.o .cstest_snapshot/test/401-hit-latency.o .cstest_snapshot/test/402-miss-latency.o .cstest_snapshot/test/403-read-bandwidth.o .cstest_snapshot/test/404-fill-bandwidth.o .cstest_snapshot/test/405-fill-eviction.o .cstest_snapshot/test/406-mshr-merge.o .cstest_snapshot/test/407-writeback-dirty.o .cstest_snapshot/test/408-set-independence.o .cstest_snapshot/test/411-queue-translation-hit.o .cstest_snapshot/test/412-queue-translation-miss.o .cstest_snapshot/test/413-hit-under-miss.o .cstest_snapshot/test/414-tag-check-bound.o .cstest_snapshot/test/415-translation-collision.o .cstest_snapshot/test/420-issue-prefetch.o .cstest_snapshot/test/421-prefetch-fill-level.o .cstest_snapshot/test/422-prefetch-hit.o .cstest_snapshot/test/423-prefetcher-activate.o .cstest_snapshot/test/424-duplicate-prefetch.o .cstest_snapshot/test/425-useless-prefetch.o .cstest_snapshot/test/426-internal-pq-size.o .cstest_snapshot/test/430-prefetcher-interface.o .cstest_snapshot/test/431-merge-prefetch.o .cstest_snapshot/test/432-prefetch-metadata.o .cstest_snapshot/test/441-replacement-bypass.o .cstest_snapshot/test/442-replacement-interface.o .cstest_snapshot/test/443-replacement-interface-selection.o .cstest_snapshot/test/444-srrip-replacement.o .cstest_snapshot/test/445-ship-replacement.o .cstest_snapshot/test/451-next-line-behavior.o .cstest_snapshot/test/452-ip-stride-behavior.o .cstest_snapshot/test/453-va-ampm-lite-behavior.o .cstest_snapshot/test/498-cache-plain-printer.o .cstest_snapshot/test/500-environment.o .cstest_snapshot/test/600-ptw-path.o .cstest_snapshot/test/601-multiple-inflight-walks.o .cstest_snapshot/test/602-walk-latency.o .cstest_snapshot/test/603-pte-page-correctness.o .cstest_snapshot/test/700-dram-size.o .cstest_snapshot/test/701-dram-scheduler.o .cstest_snapshot/test/702-dram-refresh.o .cstest_snapshot/test/750-channel-dimensions.o .cstest_snapshot/test/751-channel-bit-select.o .cstest_snapshot/test/798-dram-plain-printer.o .cstest_snapshot/test/801-vmem-duplicated.o .cstest_snapshot/test/802-pte-page.o .cstest_snapshot/test/803-vmem-offset.o .cstest_snapshot/test/900-btb-bounds-check.o .cstest_snapshot/test/instr.o .cstest_snapshot/modules/branch/bimodal/bimodal.o .cstest_snapshot/modules/branch/gshare/gshare.o .cstest_snapshot/modules/branch/hashed_perceptron/hashed_perceptron.o .cstest_snapshot/modules/branch/perceptron/perceptron.o .cstest_snapshot/modules/branch/perfect/perfect.o .cstest_snapshot/modules/btb/basic_btb/basic_btb.o .cstest_snapshot/modules/btb/basic_btb/direct_predictor.o .cstest_snapshot/modules/btb/basic_btb/indirect_predictor.o .cstest_snapshot/modules/btb/basic_btb/return_stack.o .cstest_snapshot/modules/prefetcher/berti_l1d/berti_l1d.o .cstest_snapshot/modules/prefetcher/bingo_l2/bingo_l2.o .cstest_snapshot/modules/prefetcher/ip_stride/ip_stride.o .cstest_snapshot/modules/prefetcher/next_line/next_line.o .cstest_snapshot/modules/prefetcher/no/no.o .cstest_snapshot/modules/prefetcher/spp_dev/spp_dev.o .cstest_snapshot/modules/prefetcher/va_ampm_lite/va_ampm_lite.o .cstest_snapshot/modules/replacement/drrip/drrip.o .cstest_snapshot/modules/replacement/lru/lru.o .cstest_snapshot/modules/replacement/random/random.o .cstest_snapshot/modules/replacement/ship/ship.o .cstest_snapshot/modules/replacement/srrip/srrip.o  -lCLI11 -llzma -lz -lbz2 -lfmt -lCatch2Main -lCatch2
+test/bin/000-test-main 
+Randomness seeded to: 1532246874
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+000-test-main is a Catch2 v3.12.0 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+The global history accepts pushes
+-------------------------------------------------------------------------------
+test/cpp/src/174-hashed-perceptron-ghist.cc:23
+...............................................................................
+
+benchmark name                       samples       iterations    est run time
+                                     mean          low mean      high mean
+                                     std dev       low std dev   high std dev
+-------------------------------------------------------------------------------
+Pushing into a                                                                 
+folded_shift_register                          100            26     3.2994 ms 
+                                        1.26976 us    1.26008 us    1.29065 us 
+                                        69.4178 ns    39.5582 ns    125.733 ns 
+                                                                               
+Finding the value of a                                                         
+folded_shift_register                          100           259     3.2116 ms 
+                                        125.663 ns    124.476 ns    127.998 ns 
+                                        8.19666 ns    4.80285 ns    13.5121 ns 
+                                                                               
+
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+-------------------------------------------------------------------------------
+ooo_cpu Benchmarks
+-------------------------------------------------------------------------------
+test/cpp/src/200-rob-scheduling.cc:294
+...............................................................................
+
+benchmark name                       samples       iterations    est run time
+                                     mean          low mean      high mean
+                                     std dev       low std dev   high std dev
+-------------------------------------------------------------------------------
+ooo_cpu::operate()                             100             6      3.264 ms 
+                                        5.44178 us     5.4052 us    5.52315 us 
+                                        263.761 ns    120.545 ns    447.344 ns 
+                                                                               
+
+-------------------------------------------------------------------------------
+va_ampm_lite benchmark
+-------------------------------------------------------------------------------
+test/cpp/src/453-va-ampm-lite-behavior.cc:96
+...............................................................................
+
+benchmark name                       samples       iterations    est run time
+                                     mean          low mean      high mean
+                                     std dev       low std dev   high std dev
+-------------------------------------------------------------------------------
+va_ampm_lite::prefetcher_initialize                                            
+()                                             100           533      3.198 ms 
+                                         61.574 ns    60.8794 ns      62.94 ns 
+                                        4.77929 ns     2.8922 ns    7.76904 ns 
+                                                                               
+va_ampm_lite::                                                                 
+prefetcher_cache_operate()                     100             1    87.8317 ms 
+                                        11.5664 us    11.4609 us    11.9281 us 
+                                        892.739 ns    291.053 ns    2.01942 us 
+                                                                               
+va_ampm_lite::                                                                 
+prefetcher_cycle_operate()                     100           536      3.216 ms 
+                                        59.7262 ns     59.611 ns    59.8605 ns 
+                                       0.635264 ns   0.516664 ns     0.8463 ns 
+                                                                               
+va_ampm_lite::prefetcher_cache_fill                                            
+()                                             100           304      3.192 ms 
+                                        107.679 ns    106.342 ns    110.091 ns 
+                                        8.91221 ns      5.708 ns    13.2395 ns 
+                                                                               
+va_ampm_lite::                                                                 
+prefetcher_branch_operate()                    100           348     3.2016 ms 
+                                        93.1091 ns    92.4149 ns    94.8397 ns 
+                                        5.13841 ns    1.26091 ns    9.40268 ns 
+                                                                               
+va_ampm_lite::                                                                 
+prefetcher_final_stats()                       100           537      3.222 ms 
+                                         60.018 ns    59.7174 ns    60.7642 ns 
+                                        2.26068 ns     0.7496 ns     4.4331 ns 
+                                                                               
+
+*** Reached end of trace: (true)
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+[VMEM] WARNING: physical memory size is smaller than virtual memory size.
+===============================================================================
+All tests passed (11432 assertions in 632 test cases)
+

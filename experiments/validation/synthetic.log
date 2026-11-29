@@ -1,0 +1,11 @@
+loop_k1 IPC=3.9998
+loop_k2 IPC=7.9994
+loop_jcache IPC=15.9974
+upstream_perfect IPC=15.9974
+ideal_unlimited IPC=15.9974
+random_branches IPC=4.4993
+stable_reversal IPC=4.6776
+repeat_baseline IPC=1.2684
+repeat_jcache IPC=1.2684
+btb_small IPC=0.3951
+btb_large IPC=1.8823
