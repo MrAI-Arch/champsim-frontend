@@ -166,7 +166,7 @@ def submit(run, scope, config, resume):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--dataset', type=Path, default=Path('/scratch/workloads/spec26/dataset_422'))
+    parser.add_argument('--dataset', type=Path, default=Path('/scratch/workloads/frontend_trace/spec_cpu2026/dataset_422'))
     parser.add_argument('--run', type=Path, required=True)
     parser.add_argument('--experiment', choices=['round1', 'top2'], default='round1')
     parser.add_argument('--width', type=int, default=16)

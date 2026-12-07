@@ -16,8 +16,8 @@ import tempfile
 import traceback
 
 PIN = Path('/fact_data/workloads/vp/spec26/recovery_runtime/sde-external-10.8.0-2026-03-15-lin/pinkit/pin')
-TRACE_TOOL = Path('/scratch/workloads/spec26/tools/obj-intel64/frontend.so')
-SIMPOINT = Path('/scratch/workloads/spec26/tools/simpoint/bin/simpoint')
+TRACE_TOOL = Path('/scratch/workloads/frontend_trace/spec_cpu2026/tools/obj-intel64/frontend.so')
+SIMPOINT = Path('/scratch/workloads/frontend_trace/spec_cpu2026/tools/simpoint/bin/simpoint')
 INTERVAL = 100_000_000
 ENV = dict(PATH='/usr/bin:/bin', LANG='C', LC_ALL='C', TZ='UTC',
            OMP_NUM_THREADS='1', OMP_THREAD_LIMIT='1', OMP_DYNAMIC='FALSE',

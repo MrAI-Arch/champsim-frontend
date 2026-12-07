@@ -1,7 +1,7 @@
 # Existing SPEC CPU2026 trace catalog
 
-Canonical dataset: `/scratch/workloads/spec26/dataset_422/` (read-only).
-Original SPEC runtime tree: `/scratch/workloads/spec26/spec/`.
+Canonical dataset: `/scratch/workloads/frontend_trace/spec_cpu2026/dataset_422/` (read-only).
+Original SPEC runtime tree: `/scratch/workloads/frontend_trace/spec_cpu2026/spec/`.
 The delivered dataset also contains `spec/benchspec/CPU/`, `assets/`,
 `profiles/`, and `provenance/`; the original manifest maps the ELF image paths.
 
@@ -29,14 +29,14 @@ small copies of each `registers.tsv` and `simulation_parameters.json`.
 ## Resolve an input
 
 ```bash
-export SPEC26_DATASET=/scratch/workloads/spec26/dataset_422
+export SPEC26_DATASET=/scratch/workloads/frontend_trace/spec_cpu2026/dataset_422
 python3 scripts/check_dataset.py --point 723.llvm_r.cmd01/cluster03.i000263
 ```
 
 For example, its ChampSim trace is:
 
 ```text
-/scratch/workloads/spec26/dataset_422/points/723.llvm_r.cmd01/cluster03.i000263/cluster03.i000263.champsimtrace.gz
+/scratch/workloads/frontend_trace/spec_cpu2026/dataset_422/points/723.llvm_r.cmd01/cluster03.i000263/cluster03.i000263.champsimtrace.gz
 ```
 
 The same directory contains `cluster03.i000263.pt.gz`,
@@ -63,3 +63,7 @@ with `scripts/export_dataset_catalog.py --dataset ... --output ...`.
 Scope files under `experiments/scopes/` select existing points without changing
 their weights. They do not imply that every delivered point is frontend bound.
 Aggregate supply through weighted cycles and report omitted mass explicitly.
+
+The original copied `trace_paths.tsv` records capture-time paths. Use the absolute
+paths in `points.tsv` or `/scratch/workloads/frontend_trace/catalog/trace_paths.tsv`
+for current data access.

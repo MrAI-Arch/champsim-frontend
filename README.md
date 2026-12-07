@@ -11,6 +11,7 @@
 |---|---|
 | `simulator/` | 修改后的 ChampSim、前端模型、预测器、配置与 C++ 测试 |
 | `scripts/`、`slurm/` | trace 元数据转换、运行器、Slurm 提交与汇总 |
+| `data/frontend_trace/` | 统一后的 574 点共享 trace 索引、路径映射及权限验证 |
 | `data/spec26/` | 422 个已有 SimPoint 的完整路径索引、权重、寄存器映射与仿真参数 |
 | `experiments/scopes/` | 冻结的 3 点诊断集、60 点主实验集 |
 | `experiments/reference_w16/` | 最近 3 点 × 3 策略的结果、命令与溯源收据 |
@@ -39,9 +40,9 @@ make -j2
 ## SPEC2026 与已有 trace
 
 ```text
-SPEC 原始运行树： /scratch/workloads/spec26/spec/
-固定数据集：      /scratch/workloads/spec26/dataset_422/
-原始 manifest：  /scratch/workloads/spec26/dataset_422/manifest.json
+SPEC 原始运行树： /scratch/workloads/frontend_trace/spec_cpu2026/spec/
+固定数据集：      /scratch/workloads/frontend_trace/spec_cpu2026/dataset_422/
+原始 manifest：  /scratch/workloads/frontend_trace/spec_cpu2026/dataset_422/manifest.json
 ```
 
 8 个 benchmark、37 条命令、422 个点；逐点信息在
@@ -50,7 +51,7 @@ SPEC 原始运行树： /scratch/workloads/spec26/spec/
 在另一台机器使用时，复制已有数据集后设置 `SPEC26_DATASET`：
 
 ```bash
-export SPEC26_DATASET=/scratch/workloads/spec26/dataset_422
+export SPEC26_DATASET=/scratch/workloads/frontend_trace/spec_cpu2026/dataset_422
 python3 scripts/check_dataset.py
 python3 scripts/check_dataset.py --point 723.llvm_r.cmd01/cluster03.i000263
 ```
@@ -101,3 +102,5 @@ FDIP 发出真实缓存请求，未开启 `--perfect-icache`。
 详细假设和计数器局限请先读 [simulator/FRONTEND.md](simulator/FRONTEND.md)。
 
 旧离线流程保存在 [docs/offline_workflow.md](docs/offline_workflow.md)。
+
+Current shared data paths: see [trace relocation notes](docs/trace_locations.md).

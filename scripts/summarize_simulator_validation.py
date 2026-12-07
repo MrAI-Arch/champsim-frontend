@@ -26,7 +26,7 @@ def summarize(args):
         item = json.loads(path.read_text())
         if item['binary_sha256'] != binary_sha:
             raise RuntimeError('Stale validation binary: ' + str(path))
-        register_map = Path('/scratch/workloads/spec26/dataset_422/points') / item['point'] / 'registers.tsv'
+        register_map = Path('/scratch/workloads/frontend_trace/spec_cpu2026/dataset_422/points') / item['point'] / 'registers.tsv'
         item['register_map_sha256'] = validate_register_map(register_map)
         for result in item['results'].values():
             core = json.loads(Path(result['result_json']).read_text())[-1]['roi']['cores'][0]

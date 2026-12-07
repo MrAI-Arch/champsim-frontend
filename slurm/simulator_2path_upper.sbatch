@@ -19,7 +19,7 @@ fetch_blocks="${8:-2}"
 extra=()
 if [[ "$ideal_backend" == "1" ]]; then extra+=(--ideal-backend); fi
 exec python3 "$root/scripts/run_simulator_2path_upper.py" \
-  --manifest "${SPEC26_DATASET:-/scratch/workloads/spec26/dataset_422}/manifest.json" \
+  --manifest "${SPEC26_DATASET:-/scratch/workloads/frontend_trace/spec_cpu2026/dataset_422}/manifest.json" \
   --scope "$scope" --binary "$binary" --output "$output" \
   --policy "$policy" --index "$SLURM_ARRAY_TASK_ID" --frontend-profile "$frontend_profile" \
   --fetch-blocks "$fetch_blocks" "${extra[@]}"

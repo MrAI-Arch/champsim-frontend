@@ -15,7 +15,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--catalog", type=Path, default=ROOT / "data/spec26")
     parser.add_argument("--dataset", type=Path,
-                        default=Path(os.environ.get("SPEC26_DATASET", "/scratch/workloads/spec26/dataset_422")))
+                        default=Path(os.environ.get("SPEC26_DATASET", "/scratch/workloads/frontend_trace/spec_cpu2026/dataset_422")))
     parser.add_argument("--point", help="Print the resolved paths and parameters for one exact point ID")
     args = parser.parse_args()
     locations = json.loads((args.catalog / "locations.json").read_text())

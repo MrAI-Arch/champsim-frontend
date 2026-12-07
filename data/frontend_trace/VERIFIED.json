@@ -1,0 +1,26 @@
+{
+  "generated_utc": "2026-12-07T02:55:17.262017+00:00",
+  "root": "/scratch/workloads/frontend_trace",
+  "points": 574,
+  "collections": {
+    "spec_cpu2026": 422,
+    "postgresql_benchbase": 152
+  },
+  "catalog": "/scratch/workloads/frontend_trace/catalog/trace_paths.tsv",
+  "catalog_sha256": "60d42d47e8ad001601f815ba2d7ed2ad4c73453a56845e19671e8049cf29cd6a",
+  "original_spec_manifest_sha256": "46f4fba4be730594e9250d508392f757a177e90130f18cc87d16f8cab91df190",
+  "original_postgresql_index_sha256": "ddcd3307d2cde206fca19f916119760c981041b5891200a650c1fcf21304063e",
+  "historical_receipts_have_original_paths": true,
+  "path_mapping": [
+    {
+      "old": "/scratch/workloads/spec26",
+      "new": "/scratch/workloads/frontend_trace/spec_cpu2026"
+    },
+    {
+      "old": "/scratch/workloads/BTB/PostgreSQL",
+      "new": "/scratch/workloads/frontend_trace/postgresql_benchbase"
+    }
+  ],
+  "payload_hashes_recomputed": false,
+  "validation": "Every catalog trace, disassembly, receipt and supplied metadata path exists. Payload hashes are retained from original validation receipts."
+}

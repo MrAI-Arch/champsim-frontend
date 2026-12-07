@@ -143,5 +143,5 @@ def main(args):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("root", type=Path)
-    parser.add_argument("--manifest", type=Path, default=Path("/scratch/workloads/spec26/dataset_422/manifest.json"))
+    parser.add_argument("--manifest", type=Path, default=Path("/scratch/workloads/frontend_trace/spec_cpu2026/dataset_422/manifest.json"))
     main(parser.parse_args())

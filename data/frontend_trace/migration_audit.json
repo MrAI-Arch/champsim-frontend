@@ -1,0 +1,118 @@
+{
+  "finished_utc": "2026-12-07T02:54:17.346951+00:00",
+  "counts": {
+    "directories": 68199,
+    "regular_files": 602519,
+    "logical_bytes": 3019901945802,
+    "symlinks": 1506,
+    "special_files": 3
+  },
+  "repairs": {
+    "workflow_sources": 62,
+    "permissions": 352940,
+    "existing_symlink_targets": 1296
+  },
+  "errors": [],
+  "elapsed_seconds": 389,
+  "historical_receipts_preserved": true,
+  "compatibility_symlinks_created": false,
+  "payloads_copied_or_deleted": false,
+  "path_mapping": [
+    {
+      "old": "/scratch/workloads/frontend_trace/spec26/btb_perf_lioncove_422",
+      "new": "/scratch/workloads/frontend_trace/btb_experiments/spec26_lioncove_422"
+    },
+    {
+      "old": "/scratch/workloads/frontend_trace/btb/pg_btb_lioncove_152",
+      "new": "/scratch/workloads/frontend_trace/btb_experiments/postgresql_lioncove_152"
+    },
+    {
+      "old": "/scratch/workloads/frontend_trace/spec26/btb_perf_fdip8k",
+      "new": "/scratch/workloads/frontend_trace/btb_experiments/spec26_fdip8k"
+    },
+    {
+      "old": "/scratch/workloads/frontend_trace/btb/PostgreSQL",
+      "new": "/scratch/workloads/frontend_trace/postgresql_benchbase"
+    },
+    {
+      "old": "/scratch/workloads/spec26/btb_perf_lioncove_422",
+      "new": "/scratch/workloads/frontend_trace/btb_experiments/spec26_lioncove_422"
+    },
+    {
+      "old": "/scratch/workloads/BTB/pg_btb_lioncove_152",
+      "new": "/scratch/workloads/frontend_trace/btb_experiments/postgresql_lioncove_152"
+    },
+    {
+      "old": "/scratch/workloads/spec26/btb_perf_fdip8k",
+      "new": "/scratch/workloads/frontend_trace/btb_experiments/spec26_fdip8k"
+    },
+    {
+      "old": "/scratch/workloads/frontend_trace/spec26",
+      "new": "/scratch/workloads/frontend_trace/spec_cpu2026"
+    },
+    {
+      "old": "/scratch/workloads/frontend_trace/btb",
+      "new": "/scratch/workloads/frontend_trace/btb_experiments"
+    },
+    {
+      "old": "/scratch/workloads/BTB/PostgreSQL",
+      "new": "/scratch/workloads/frontend_trace/postgresql_benchbase"
+    },
+    {
+      "old": "/scratch/workloads/spec26",
+      "new": "/scratch/workloads/frontend_trace/spec_cpu2026"
+    },
+    {
+      "old": "/scratch/workloads/BTB",
+      "new": "/scratch/workloads/frontend_trace/btb_experiments"
+    }
+  ],
+  "physical_move_receipt": {
+    "base": "/scratch/workloads/frontend_trace",
+    "moves": [
+      {
+        "from": "/scratch/workloads/frontend_trace/spec26/btb_perf_fdip8k",
+        "to": "/scratch/workloads/frontend_trace/btb_experiments/spec26_fdip8k",
+        "inode_before": 1100010444481,
+        "inode_after": 1100010444481,
+        "device": 62
+      },
+      {
+        "from": "/scratch/workloads/frontend_trace/spec26/btb_perf_lioncove_422",
+        "to": "/scratch/workloads/frontend_trace/btb_experiments/spec26_lioncove_422",
+        "inode_before": 2199409925915,
+        "inode_after": 2199409925915,
+        "device": 62
+      },
+      {
+        "from": "/scratch/workloads/frontend_trace/btb/pg_btb_lioncove_152",
+        "to": "/scratch/workloads/frontend_trace/btb_experiments/postgresql_lioncove_152",
+        "inode_before": 1100010901972,
+        "inode_after": 1100010901972,
+        "device": 62
+      },
+      {
+        "from": "/scratch/workloads/frontend_trace/btb/PostgreSQL",
+        "to": "/scratch/workloads/frontend_trace/postgresql_benchbase",
+        "inode_before": 1100010845398,
+        "inode_after": 1100010845398,
+        "device": 62
+      },
+      {
+        "from": "/scratch/workloads/frontend_trace/spec26",
+        "to": "/scratch/workloads/frontend_trace/spec_cpu2026",
+        "inode_before": 1100010126060,
+        "inode_after": 1100010126060,
+        "device": 62
+      }
+    ],
+    "legacy_roots": [
+      "/scratch/workloads/spec26",
+      "/scratch/workloads/BTB"
+    ],
+    "compatibility_symlinks_created": false
+  },
+  "original_regular_file_count": 602519,
+  "regular_file_count_preserved": true,
+  "logical_bytes_note": "Logical size counts multiple hardlinks; it is not exclusive allocated disk usage."
+}

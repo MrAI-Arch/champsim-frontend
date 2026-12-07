@@ -73,13 +73,13 @@ blocks per cycle under the same width. Consequently, ideal TC need not beat
 
 ```bash
 python3 scripts/submit_offline.py \
-  --dataset /scratch/workloads/spec26/dataset_422 \
+  --dataset /scratch/workloads/frontend_trace/spec_cpu2026/dataset_422 \
   --run results/round1_w16 --width 16 --max-taken 5 --concurrency 16
 ```
 
 This freezes **422 unique runtime-matched points / 37 commands / 8 programs**,
 their original weights and per-point measurement counts, analyzer sources,
-binary hash, and configuration. Data under `/scratch/workloads/spec26/` is
+binary hash, and configuration. Data under `/scratch/workloads/frontend_trace/spec_cpu2026/` is
 read-only. Do not combine it with overlapping candidate directories. The
 workloads were selected from literature; frontend-bound status is not yet
 measured for every point.

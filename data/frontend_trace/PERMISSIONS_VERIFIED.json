@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "counts": {
+    "directories": 68200,
+    "regular_files": 602526,
+    "symlinks": 1506,
+    "special_files": 3
+  },
+  "issues": [],
+  "elapsed_seconds": 80,
+  "directories_and_files_readable_by_all": true,
+  "old_roots_present": false
+}

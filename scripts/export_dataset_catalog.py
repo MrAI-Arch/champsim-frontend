@@ -78,7 +78,7 @@ def export(dataset, output):
     locations = {
         "generated_utc": datetime.now(timezone.utc).isoformat(),
         "dataset_root": str(dataset),
-        "spec_root": "/scratch/workloads/spec26/spec",
+        "spec_root": "/scratch/workloads/frontend_trace/spec_cpu2026/spec",
         "dataset_spec_root": str(dataset / "spec"),
         "manifest_sha256": digest(manifest),
         "points": len(points),
@@ -95,7 +95,7 @@ def export(dataset, output):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--dataset", type=Path, default=Path("/scratch/workloads/spec26/dataset_422"))
+    parser.add_argument("--dataset", type=Path, default=Path("/scratch/workloads/frontend_trace/spec_cpu2026/dataset_422"))
     parser.add_argument("--output", type=Path, default=Path("data/spec26"))
     args = parser.parse_args()
     print(json.dumps(export(args.dataset, args.output), indent=2))

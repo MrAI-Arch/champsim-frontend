@@ -1,0 +1,50 @@
+[
+  {
+    "old": "/scratch/workloads/frontend_trace/spec26/btb_perf_lioncove_422",
+    "new": "/scratch/workloads/frontend_trace/btb_experiments/spec26_lioncove_422"
+  },
+  {
+    "old": "/scratch/workloads/frontend_trace/btb/pg_btb_lioncove_152",
+    "new": "/scratch/workloads/frontend_trace/btb_experiments/postgresql_lioncove_152"
+  },
+  {
+    "old": "/scratch/workloads/frontend_trace/spec26/btb_perf_fdip8k",
+    "new": "/scratch/workloads/frontend_trace/btb_experiments/spec26_fdip8k"
+  },
+  {
+    "old": "/scratch/workloads/frontend_trace/btb/PostgreSQL",
+    "new": "/scratch/workloads/frontend_trace/postgresql_benchbase"
+  },
+  {
+    "old": "/scratch/workloads/spec26/btb_perf_lioncove_422",
+    "new": "/scratch/workloads/frontend_trace/btb_experiments/spec26_lioncove_422"
+  },
+  {
+    "old": "/scratch/workloads/BTB/pg_btb_lioncove_152",
+    "new": "/scratch/workloads/frontend_trace/btb_experiments/postgresql_lioncove_152"
+  },
+  {
+    "old": "/scratch/workloads/spec26/btb_perf_fdip8k",
+    "new": "/scratch/workloads/frontend_trace/btb_experiments/spec26_fdip8k"
+  },
+  {
+    "old": "/scratch/workloads/frontend_trace/spec26",
+    "new": "/scratch/workloads/frontend_trace/spec_cpu2026"
+  },
+  {
+    "old": "/scratch/workloads/frontend_trace/btb",
+    "new": "/scratch/workloads/frontend_trace/btb_experiments"
+  },
+  {
+    "old": "/scratch/workloads/BTB/PostgreSQL",
+    "new": "/scratch/workloads/frontend_trace/postgresql_benchbase"
+  },
+  {
+    "old": "/scratch/workloads/spec26",
+    "new": "/scratch/workloads/frontend_trace/spec_cpu2026"
+  },
+  {
+    "old": "/scratch/workloads/BTB",
+    "new": "/scratch/workloads/frontend_trace/btb_experiments"
+  }
+]

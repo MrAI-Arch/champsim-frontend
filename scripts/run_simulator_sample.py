@@ -76,7 +76,7 @@ def main(args):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--manifest', type=Path, default=Path('/scratch/workloads/spec26/dataset_422/manifest.json'))
+    parser.add_argument('--manifest', type=Path, default=Path('/scratch/workloads/frontend_trace/spec_cpu2026/dataset_422/manifest.json'))
     parser.add_argument('--binary', type=Path, default=Path('simulator/bin/frontend_w16'))
     parser.add_argument('--output', type=Path, default=Path('results/simulator/real_samples'))
     parser.add_argument('--index', type=int, required=True)
