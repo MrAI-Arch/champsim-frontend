@@ -2,7 +2,9 @@
 
 现有解耦前端、Jcache 和理想 top-2 路径模型的可复用源码快照，供独立前端工作继续开发。
 模拟器基于 ChampSim `5f0be14a12f81baec35583dd4721afa654e93981`；保留上游源码、测试和许可证。
-当前实验假设见 [simulator/FRONTEND.md](simulator/FRONTEND.md)，接手入口见
+当前实验假设见 [simulator/FRONTEND.md](simulator/FRONTEND.md)，完整建模规范见
+[docs/technical_route.md](docs/technical_route.md)，实施过程见
+[docs/implementation_history.md](docs/implementation_history.md)，接手入口见
 [docs/handoff.md](docs/handoff.md)。
 
 ## 目录
@@ -16,6 +18,8 @@
 | `experiments/scopes/` | 冻结的 3 点诊断集、60 点主实验集 |
 | `experiments/reference_w16/` | 最近 3 点 × 3 策略的结果、命令与溯源收据 |
 | `tools/`、`tests/` | C++ 离线供指 / top-2 profiling 工具及回归测试 |
+| `docs/technical_route.md` | 完整前端、Jcache、2-path 建模规范和统计口径 |
+| `docs/implementation_history.md` | 从离线分析到解耦前端和 Jcache 的实施过程 |
 
 ## 构建
 

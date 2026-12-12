@@ -2,9 +2,10 @@
 
 This snapshot preserves the implemented model at export time. The source starts
 from ChampSim `5f0be14a12f81baec35583dd4721afa654e93981`; see `UPSTREAM.json`.
-Build/run examples are in the repository-root README. No timing-model source was
-changed for this export. Historical result commands are under
-`../experiments/reference_w16/`.
+Build/run examples are in the repository-root README. The complete model is in
+`../docs/technical_route.md`; the chronological implementation record is in
+`../docs/implementation_history.md`. No timing-model source was changed for this
+export. Historical result commands are under `../experiments/reference_w16/`.
 
 ## Configuration profiles
 

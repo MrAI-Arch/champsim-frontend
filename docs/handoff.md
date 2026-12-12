@@ -1,9 +1,12 @@
 # Frontend research handoff
 
+The checked-in implementation includes the decoupled frontend, retirement-trained Jcache, and ideal 2-path Jcache upper bound.
+
 This is a source snapshot of `/scratch/ningzhiai/micro27_frontend`, exported for
-an independent frontend project. The original simulator checkout and completed
-experiment directories are retained on the cluster. Source checksums and
-validation receipts are under `experiments/`.
+an independent frontend project. Read `technical_route.md` for the complete model
+and `implementation_history.md` for the development sequence before changing anssumption. The original simulator checkout and completed experiment directories
+are retained on the cluster. Source checksums and validation receipts are under
+`experiments/`.
 
 ## Entry points
 
@@ -19,7 +22,7 @@ validation receipts are under `experiments/`.
 | Run a frozen point/policy | `scripts/run_simulator_2path_upper.py` |
 | Submit independent 1-core arrays | `scripts/submit_simulator_2path_upper.py`, `slurm/simulator_2path_upper.sbatch` |
 
-Read `simulator/FRONTEND.md` before changing assumptions. The checked-in model
+Read `simulator/FRONTEND.md` and `docs/technical_route.md` before changing assumptions. The checked-in model
 is trace-guided with target-error stalls. It is useful as a starting point, but
 a physical direction predictor, wrong-path execution or realistic simultaneous
 two-path execution needs explicit additional modeling.
